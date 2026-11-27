@@ -126,6 +126,8 @@ On the original data (as of 20 Apr 2025): Warm Partner Introductions, Creator Ne
 
 ## 5. Setup
 
+**The submission is a zip you run locally.** It holds the code and a snapshot of its database (`data/db-snapshot.tgz`, embedded Postgres), restored into `.pglite-data` on first start, so there's no server or account to set up. `SUBMISSION.md` has the quick start and the logins.
+
 Requirements: Node 20+.
 
 ```bash
@@ -136,15 +138,17 @@ npm run dev                    # http://localhost:3000
 
 | Variable | Purpose |
 |---|---|
-| `DATABASE_URL` | Neon connection string. **If empty, the app uses an embedded Postgres (PGlite) in `./.pglite-data`**, so it runs locally with no setup. |
+| `DATABASE_URL` | Optional. **Leave empty to use the embedded Postgres (PGlite) in `./.pglite-data`**, which is how the submission runs. Set it to a Neon connection string only to use a hosted database. |
 | `GEMINI_API_KEY` | Google AI Studio key. Needs a project on the free tier or with credits. |
 | `GEMINI_MODEL` | Optional model override. |
-| `AUTH_SECRET` | Signs session cookies. **Required in production** (16+ random characters); local dev falls back to a fixed dev secret. |
+| `AUTH_SECRET` | Signs session cookies. Optional for local runs, which use a fixed fallback. **Required on a hosted deployment** (16+ random characters). |
 | `ADMIN_PASSWORD`, `MEMBER_PASSWORD` | Passwords for the demo accounts created on first run. Set them before the first run of any public deployment. |
 
 On first request the app creates the schema and loads the original dataset automatically. Use **Data & Rules → Reset data** to restore the original data at any time.
 
-**Deploy (Vercel + Neon):** import the repo into Vercel and add `DATABASE_URL` (Neon), `GEMINI_API_KEY`, `AUTH_SECRET`, `ADMIN_PASSWORD` and `MEMBER_PASSWORD` as environment variables. The first request seeds the Neon database.
+**Building the submission zip:** stop the dev server, then run `npm run package`. It writes `submission/sponsor-growth-center.zip` with the tracked source files, `SUBMISSION.md` and a database snapshot made with PGlite's own export, which stays portable even if the server was stopped uncleanly (a copied database folder doesn't). `--no-data` leaves the snapshot out (the database is rebuilt from the dataset on first run). `--include-env` also ships `.env.local`, which means your Gemini key goes to whoever gets the zip.
+
+**Optional hosted deploy (Vercel + Neon):** import the repo into Vercel and add `DATABASE_URL` (Neon), `GEMINI_API_KEY`, `AUTH_SECRET`, `ADMIN_PASSWORD` and `MEMBER_PASSWORD` as environment variables. The first request seeds the Neon database.
 
 **Checks:**
 

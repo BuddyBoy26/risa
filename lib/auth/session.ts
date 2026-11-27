@@ -14,7 +14,9 @@ const DEV_SECRET = "dev-only-insecure-secret-change-me";
 function secret() {
   const s = process.env.AUTH_SECRET;
   if (s && s.length >= 16) return s;
-  if (process.env.NODE_ENV === "production") throw new Error("AUTH_SECRET must be set (16+ chars) in production.");
+  // A hosted deployment must set its own secret. A local run (npm run dev, or a local npm start from the
+  // submission zip) uses a fixed fallback: fine on one machine, but anyone who knows it could forge a cookie.
+  if (process.env.VERCEL) throw new Error("AUTH_SECRET must be set (16+ chars) on a hosted deployment.");
   return DEV_SECRET;
 }
 

@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test:tools": "cross-env PGLITE_DIR=.pglite-test node --import tsx scripts/test-tools.ts",
-    "check:metrics": "node --import tsx scripts/check.ts"
+    "check:metrics": "node --import tsx scripts/check.ts",
+    "package": "node --import tsx scripts/package-zip.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.0",

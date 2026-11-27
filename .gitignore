@@ -44,3 +44,9 @@ next-env.d.ts
 # local embedded Postgres (used when DATABASE_URL is not set)
 .pglite-data
 .pglite-test
+
+# submission zip output and exported decks
+/submission
+*.pptx
+.pglite-data.broken-*
+/data/db-snapshot.tgz
