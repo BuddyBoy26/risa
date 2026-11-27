@@ -1,6 +1,6 @@
 # Sponsor Growth Center
 
-The command center for **Challenge B: Sponsorship Growth** of the RISA Labs Growth APM assignment. The festival is in **Mumbai**. The app has four parts:
+The command center for **Challenge B: Sponsorship Growth** of the RISA Labs Growth APM assignment. The festival is in **Mumbai**. The app has these parts, behind admin and team-member logins:
 
 - An analytics dashboard: the sponsor funnel, targets vs. actuals, campaign diagnostics and a projection.
 - A management tool: the deal pipeline, cash collection, tasks and a decision log.
@@ -20,6 +20,31 @@ The command center for **Challenge B: Sponsorship Growth** of the RISA Labs Grow
 | **Tasks & Decisions** | Board and list views of tasks with owner, due date, priority, status and a link to a campaign or deal. "Overdue" is judged against the selected date. The decision log records scale/change/stop calls together with the evidence at the time. |
 | **Data & Rules** | Where each figure comes from (source, app data, simulated, assumption), funnel definitions, duplicates removed, known data gaps, and **Reset to original data**. |
 | **AI Copilot** | A side panel on every page. Details in §4. |
+| **My dashboard** (members) | A team member's own view: their confirmed deals and value, cash received vs outstanding, open deals by idle time, win rate, tasks, rank on the team leaderboard, their funnel, and a "Needs your attention" list (overdue tasks, deals idle 14+ days, confirmed money not logged). |
+| **Admin console** (admins) | Team performance per owner with a link to each member's dashboard, user management (add users, change role, link to an owner, reset passwords, deactivate), and an audit trail of every change made in the app and who made it. |
+
+### Logins and roles
+
+Every page and API route requires signing in. There are two roles:
+
+| | Admin (growth lead) | Team member |
+|---|---|---|
+| Lands on | Command Center (team) | My dashboard |
+| Read team data | Everything | Everything (Command Center is shown as a read-only "Team overview") |
+| Deals: change stage, log/remove cash | Any deal | Only deals they own |
+| Tasks | Create, edit, assign to anyone | Create for themselves; edit only their own tasks |
+| Budgets, decision log, data reset | Yes | No |
+| Admin console, user management, other members' dashboards | Yes | No |
+| Copilot | All tools | Same read tools; "my" means their owner; can't propose decisions; proposals they aren't allowed to confirm are refused up front |
+
+**Demo accounts** (created on first run; change them on the Account page or in the Admin console):
+
+| Username | Role | Works as | Default password |
+|---|---|---|---|
+| `admin` | admin | – | `admin123` (or `ADMIN_PASSWORD`) |
+| `riya`, `kabir`, `meera`, `nisha` | member | Riya Kapoor (T01), Kabir Shah (T02), Meera Iyer (T03), Nisha Rao (T05) | `team123` (or `MEMBER_PASSWORD`) |
+
+**How it's enforced:** passwords are hashed with scrypt. Signing in sets a signed (HMAC-SHA256), HTTP-only, 12-hour session cookie. Middleware redirects signed-out visitors to `/login` and keeps members out of `/admin`. Every API call re-reads the user from the database, so role changes and deactivation apply immediately. Permission checks live inside the write functions in `lib/actions.ts`, so they apply equally to the UI and to Copilot proposals confirmed by the user. Five failed sign-ins lock that username for a minute. Each app change records who made it (`created_by` / `changed_by`). **Reset data** never touches accounts.
 
 Every edit is saved in Postgres and every view re-reads the data after a change, so analytics and Copilot answers always reflect the current data.
 
@@ -114,10 +139,12 @@ npm run dev                    # http://localhost:3000
 | `DATABASE_URL` | Neon connection string. **If empty, the app uses an embedded Postgres (PGlite) in `./.pglite-data`**, so it runs locally with no setup. |
 | `GEMINI_API_KEY` | Google AI Studio key. Needs a project on the free tier or with credits. |
 | `GEMINI_MODEL` | Optional model override. |
+| `AUTH_SECRET` | Signs session cookies. **Required in production** (16+ random characters); local dev falls back to a fixed dev secret. |
+| `ADMIN_PASSWORD`, `MEMBER_PASSWORD` | Passwords for the demo accounts created on first run. Set them before the first run of any public deployment. |
 
 On first request the app creates the schema and loads the original dataset automatically. Use **Data & Rules → Reset data** to restore the original data at any time.
 
-**Deploy (Vercel + Neon):** import the repo into Vercel and add `DATABASE_URL` (Neon) and `GEMINI_API_KEY` as environment variables. The first request seeds the Neon database.
+**Deploy (Vercel + Neon):** import the repo into Vercel and add `DATABASE_URL` (Neon), `GEMINI_API_KEY`, `AUTH_SECRET`, `ADMIN_PASSWORD` and `MEMBER_PASSWORD` as environment variables. The first request seeds the Neon database.
 
 **Checks:**
 
@@ -140,7 +167,8 @@ npx tsc --noEmit && npm run lint
 - The source has **no spend, no cash receipts and no loss reasons**. Spend is simulated. Cash counts only what is logged in the app. Loss reasons can't be analysed.
 - The projection uses assumed stage probabilities, not fitted ones. The dataset has too few closed deals per stage to fit them reliably.
 - Edits are dated to the end of the selected date. A later version in the source data still wins after its own date, which is how the history model is meant to work.
-- No login or roles. Anyone with the link can edit; use Reset to restore.
+- Accounts are simple username/password with two roles. No SSO, password-reset email or 2FA. The sign-in throttle is in memory, so it resets on restart and isn't shared across serverless instances.
+- Members can read all team data (deliberate, for transparency); only writes are restricted by ownership.
 - The Gemini free tier has rate limits, and Google may use free-tier prompts to improve its products. That's acceptable here because the data is synthetic.
 - Metrics are computed in memory on each request. That's fine for thousands of rows; at much larger scale they should move to SQL views.
 

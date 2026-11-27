@@ -26,7 +26,7 @@ function attention(s: Snapshot) {
 }
 
 export default function CommandCenter() {
-  const { asOf } = useApp();
+  const { asOf, isAdmin, user } = useApp();
   const { data: s, error } = useData<Snapshot>((d) => `/api/snapshot?asOf=${d}`);
   const { data: tr } = useData<TrendPts>((d) => `/api/trend?metrics=confirmed,qualified&step=3&to=${d}`);
   if (!s) return <Loading error={error} />;
@@ -40,8 +40,8 @@ export default function CommandCenter() {
   return (
     <div className="space-y-4">
       <PageHeader
-        title="Command Center"
-        desc={<>Sponsorship funnel, targets and pipeline for the festival, as of the end of {fmtDate(asOf)} (IST). {t.event_passed ? <b>The event ({fmtDate(t.event_date)}) has already started.</b> : <>{t.days_to_event} days to the event ({fmtDate(t.event_date)}).</>}</>}
+        title={isAdmin || !user ? "Command Center" : "Team overview"}
+        desc={<>{!isAdmin && user && <>Read-only view of the whole team. <Link href="/me" className="text-accent underline">Your own dashboard</Link> has your deals and tasks. </>}Sponsorship funnel, targets and pipeline for the festival, as of the end of {fmtDate(asOf)} (IST). {t.event_passed ? <b>The event ({fmtDate(t.event_date)}) has already started.</b> : <>{t.days_to_event} days to the event ({fmtDate(t.event_date)}).</>}</>}
       />
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 2xl:grid-cols-6">

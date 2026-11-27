@@ -1,6 +1,7 @@
 import { GoogleGenAI, type Content, type Part } from "@google/genai";
 import type { Db } from "../db";
-import { TOOLS, makeToolCtx, runTool, type Proposal } from "./tools";
+import { toolsFor, makeToolCtx, runTool, type Proposal } from "./tools";
+import type { Me } from "../auth/users";
 import { istDate } from "../metrics";
 
 export const DEFAULT_MODEL = "gemini-2.5-flash";
@@ -34,7 +35,19 @@ async function generateWithRetry(ai: GoogleGenAI, req: GenReq) {
 export interface ToolTrace { name: string; args: Record<string, unknown>; ok: boolean; preview: string }
 export interface CopilotResult { reply: string; history: Content[]; tools: ToolTrace[]; proposals: Proposal[]; model: string }
 
-function systemPrompt(asOf: string, ds: Awaited<ReturnType<typeof makeToolCtx>>["ds"]) {
+function userSection(me: Me, ds: Awaited<ReturnType<typeof makeToolCtx>>["ds"]) {
+  if (me.role === "admin") return `SIGNED-IN USER
+- ${me.display_name} (username ${me.username}), role ADMIN (growth lead). Can change anything: any deal, task, cash receipt, budgets and the decision log.`;
+  const o = ds.owners.find((x) => x.owner_id === me.owner_id);
+  return `SIGNED-IN USER
+- ${me.display_name} (username ${me.username}), role TEAM MEMBER, linked to owner ${me.owner_id}${o ? ` = ${o.owner_name}` : ""}.
+- "My/I/mine" means owner ${me.owner_id}: filter tools by owner ${me.owner_id} for questions about their deals, brands, tasks or performance.
+- They can read all team data, but can only change THEIR OWN deals (stage, cash) and tasks, and can only assign tasks to themselves.
+  They cannot record campaign decisions or edit budgets (admin only). If they ask for something outside their permissions,
+  say so and offer an allowed alternative (e.g. a task for themselves to raise it with the admin).`;
+}
+
+function systemPrompt(me: Me, asOf: string, ds: Awaited<ReturnType<typeof makeToolCtx>>["ds"]) {
   return `You are the Growth Analyst & Copilot inside the "Sponsor Growth Center" for a college festival's sponsorship team (Challenge B: maximise sponsorship cash collected). The team works from Mumbai.
 
 DATA CONTEXT
@@ -43,6 +56,8 @@ DATA CONTEXT
 - Owners: ${ds.owners.map((o) => `${o.owner_id}=${o.owner_name}`).join(", ")}.
 - Sponsor campaigns: ${ds.campaigns.map((c) => `${c.sponsor_campaign_id}=${c.campaign_name} (${c.channel})`).join("; ")}.
 - Data changes while you work (users edit stages, tasks, cash). Always call tools for current numbers; never reuse numbers from memory or earlier turns if the question needs fresh data.
+
+${userSection(me, ds)}
 
 HARD RULES
 1. Every number you state must come from a tool result in this conversation. Use the calculate tool for any arithmetic beyond reading a value. Never invent or estimate numbers silently.
@@ -69,12 +84,13 @@ function trimHistory(h: Content[]) {
   return h.slice(i);
 }
 
-export async function runCopilot(db: Db, opts: { message: string; history: Content[]; asOf: string }): Promise<CopilotResult> {
+export async function runCopilot(db: Db, me: Me, opts: { message: string; history: Content[]; asOf: string }): Promise<CopilotResult> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw Object.assign(new Error("GEMINI_API_KEY is not set. Add it to .env.local (local) or the Vercel project settings."), { status: 503 });
   let model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
   const ai = new GoogleGenAI({ apiKey: key, apiVersion: "v1beta", httpOptions: { timeout: 25_000 } }); // *-latest aliases and function calling live on v1beta
-  const ctx = await makeToolCtx(db, opts.asOf);
+  const ctx = await makeToolCtx(db, me, opts.asOf);
+  const tools = toolsFor(me);
   const contents: Content[] = [...trimHistory(opts.history ?? []), { role: "user", parts: [{ text: opts.message }] }];
   const traces: ToolTrace[] = [];
 
@@ -83,8 +99,8 @@ export async function runCopilot(db: Db, opts: { message: string; history: Conte
       model,
       contents,
       config: {
-        systemInstruction: systemPrompt(opts.asOf, ctx.ds),
-        tools: [{ functionDeclarations: TOOLS.map((t) => ({ name: t.name, description: t.description, parametersJsonSchema: t.parameters })) }],
+        systemInstruction: systemPrompt(me, opts.asOf, ctx.ds),
+        tools: [{ functionDeclarations: tools.map((t) => ({ name: t.name, description: t.description, parametersJsonSchema: t.parameters })) }],
         temperature: 0.2,
       },
     });

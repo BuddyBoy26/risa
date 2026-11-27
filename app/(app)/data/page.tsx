@@ -6,7 +6,7 @@ import { inr } from "@/lib/format";
 import type { Snapshot } from "@/lib/metrics";
 
 export default function DataPage() {
-  const { meta, refresh } = useApp();
+  const { meta, refresh, isAdmin } = useApp();
   const { data: s, error } = useData<Snapshot>((d) => `/api/snapshot?asOf=${d}`);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
@@ -46,14 +46,15 @@ export default function DataPage() {
             <tr key={b.sponsor_campaign_id} className="border-b border-line last:border-0"><td className="py-1.5">{meta.campaigns.find((c) => c.id === b.sponsor_campaign_id)?.name}</td><td className="num">{inr(b.budget_inr)}</td><td className="text-xs text-muted">{b.source === "user_edited" ? "edited in app" : b.cost_basis}</td></tr>
           ))}</tbody></table>
         </Card>
-        <Card title="Reset to original data" subtitle="Restores the source dataset and default tasks/budgets. Clears stage edits, cash receipts and decisions.">
+        {isAdmin && <Card title="Reset to original data" subtitle="Restores the source dataset and default tasks/budgets. Clears stage edits, cash receipts and decisions.">
           <Button variant="danger" disabled={busy} onClick={async () => {
             if (!confirm("Reset all data to the original dataset? Stage edits, tasks, cash receipts and decisions made in the app will be lost.")) return;
             setBusy(true);
             try { await send("/api/admin/reset", "POST"); setMsg("Reset complete."); refresh(); } catch (e) { setMsg(String(e)); } finally { setBusy(false); }
           }}>{busy ? "Resetting…" : "Reset data"}</Button>
           {msg && <p className="mt-2 text-sm text-muted">{msg}</p>}
-        </Card>
+          <p className="mt-2 text-xs text-muted">Login accounts are kept.</p>
+        </Card>}
       </div>
     </div>
   );

@@ -8,6 +8,12 @@ interface Proposal { id: string; kind: string; payload: Record<string, unknown>;
 interface Trace { name: string; args: Record<string, unknown>; ok: boolean; preview: string }
 interface Msg { role: "user" | "assistant" | "error"; text: string; tools?: Trace[]; proposals?: Proposal[]; asOf?: string }
 
+const MEMBER_SUGGESTIONS = [
+  "How am I doing vs the rest of the team?",
+  "Which of my deals are stalled, and what should I do next?",
+  "Which of my confirmed partners still owe cash?",
+  "Create a follow-up task for my oldest open deal.",
+];
 const SUGGESTIONS = [
   "Are we on track for the partnership target? What's the gap?",
   "Which campaigns should we scale, change or stop?",
@@ -51,7 +57,10 @@ function Md({ text }: { text: string }) {
 }
 
 export function Copilot({ onClose }: { onClose: () => void }) {
-  const { asOf, refresh, meta } = useApp();
+  const { asOf, refresh, meta, user, isAdmin } = useApp();
+  // Chat is stored per user so switching accounts on one browser never shows someone else's conversation.
+  const key = user ? `sgc.chat.${user.username}` : null;
+  const loadedKey = useRef<string | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [history, setHistory] = useState<unknown[]>([]);
   const [notes, setNotes] = useState<string[]>([]);
@@ -60,15 +69,17 @@ export function Copilot({ onClose }: { onClose: () => void }) {
   const end = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    try {
-      const s = JSON.parse(localStorage.getItem("sgc.chat") ?? "null");
-      if (s) { setMsgs(s.msgs ?? []); setHistory(s.history ?? []); }
-    } catch {}
-  }, []);
+    if (!key) return;
+    let s: { msgs?: Msg[]; history?: unknown[] } | null = null;
+    try { localStorage.removeItem("sgc.chat"); s = JSON.parse(localStorage.getItem(key) ?? "null"); } catch {}
+    setMsgs(s?.msgs ?? []); setHistory(s?.history ?? []);
+    loadedKey.current = key;
+  }, [key]);
   useEffect(() => {
-    try { localStorage.setItem("sgc.chat", JSON.stringify({ msgs: msgs.slice(-40), history: history.slice(-40) })); } catch {}
+    if (!key || loadedKey.current !== key) return;
+    try { localStorage.setItem(key, JSON.stringify({ msgs: msgs.slice(-40), history: history.slice(-40) })); } catch {}
     end.current?.scrollIntoView({ behavior: "smooth" });
-  }, [msgs, history]);
+  }, [msgs, history, key]);
 
   async function ask(text: string) {
     const q = text.trim();
@@ -128,7 +139,7 @@ export function Copilot({ onClose }: { onClose: () => void }) {
         {!msgs.length && (
           <div className="space-y-2">
             <p className="text-sm text-muted">Ask about performance, bottlenecks or what to do next. Every number comes from the app&apos;s data, and it asks before changing anything.</p>
-            {SUGGESTIONS.map((s) => (
+            {(isAdmin ? SUGGESTIONS : MEMBER_SUGGESTIONS).map((s) => (
               <button key={s} onClick={() => ask(s)} className="block w-full rounded-lg border border-line px-3 py-2 text-left text-sm hover:bg-panel-2">{s}</button>
             ))}
           </div>

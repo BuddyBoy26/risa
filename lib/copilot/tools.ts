@@ -10,7 +10,8 @@ import {
   STAGE_WIN_PROB, TREND_METRICS, ALL_STAGES, istDate,
 } from "../metrics";
 import { RULE_TEXT } from "../rules";
-import { validateAction, type ActionKind } from "../actions";
+import { validateAction, type ActionKind, checkActionAllowed } from "../actions";
+import type { Me } from "../auth/users";
 
 export interface Proposal { id: string; kind: ActionKind; payload: Record<string, unknown>; summary: string }
 
@@ -20,7 +21,7 @@ type Args = Record<string, unknown>;
 const CASH_NOTE = "cash_collected_inr counts ONLY receipts logged in this app. The source dataset contains no payment/bank data, so ₹0 means 'no receipts logged yet', NOT 'sponsors have not paid'. Confirmed value is a committed amount, not cash. Say this when reporting cash.";
 type Schema = { type: "object"; properties: Record<string, unknown>; required?: string[] };
 interface ToolDef { name: string; description: string; parameters: Schema; run: (a: Args, ctx: ToolCtx) => Promise<unknown> }
-export interface ToolCtx { db: Db; ds: Dataset; asOf: string; proposals: Proposal[] }
+export interface ToolCtx { db: Db; me: Me; ds: Dataset; asOf: string; proposals: Proposal[] }
 
 const asOf = { type: "string", description: "Snapshot date YYYY-MM-DD (end of day IST). Omit to use the date selected in the app." };
 const dateRe = /^\d{4}-\d{2}-\d{2}$/;
@@ -42,9 +43,11 @@ function resolveOwner(ds: Dataset, v: unknown) {
   return o.owner_id;
 }
 
-function propose(c: ToolCtx, kind: ActionKind, payload: Args, summary: string) {
+async function propose(c: ToolCtx, kind: ActionKind, payload: Args, summary: string) {
   const v = validateAction(kind, payload);
   if (!v.success) return { status: "invalid_proposal", errors: v.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`) };
+  const denied = await checkActionAllowed(c.db, c.me, kind, v.data as Args);
+  if (denied) return { status: "not_permitted", reason: denied, note: "Tell the user they can't do this with their role, and suggest asking the owner or an admin (e.g. as a task for themselves)." };
   const p: Proposal = { id: `P${c.proposals.length + 1}-${Date.now().toString(36)}`, kind, payload: v.data as Args, summary };
   c.proposals.push(p);
   return { status: "awaiting_user_confirmation", proposal_id: p.id, summary, note: "Shown to the user with Confirm/Dismiss buttons. It is NOT saved yet. Do not say it was done." };
@@ -232,8 +235,13 @@ export const TOOLS: ToolDef[] = [
   },
 ];
 
-export async function makeToolCtx(db: Db, asOfDate: string): Promise<ToolCtx> {
-  return { db, ds: await loadDataset(db), asOf: asOfDate, proposals: [] };
+export async function makeToolCtx(db: Db, me: Me, asOfDate: string): Promise<ToolCtx> {
+  return { db, me, ds: await loadDataset(db), asOf: asOfDate, proposals: [] };
+}
+
+/** Tools offered to the model for this user: members don't get the admin-only decision log. */
+export function toolsFor(me: Me) {
+  return me.role === "admin" ? TOOLS : TOOLS.filter((t) => t.name !== "propose_decision");
 }
 
 export async function runTool(name: string, args: Args, ctx: ToolCtx) {

@@ -1,16 +1,17 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useApp, useData, send } from "@/components/app-context";
 import { Card, Badge, Loading, PageHeader, Button, inputCls } from "@/components/ui";
 import { fmtDate } from "@/lib/format";
 
-interface Task { task_id: number; title: string; description: string | null; owner_id: string | null; due_date: string | null; status: string; priority: string; linked_type: string | null; linked_id: string | null; origin: string }
+interface Task { task_id: number; title: string; description: string | null; owner_id: string | null; due_date: string | null; status: string; priority: string; linked_type: string | null; linked_id: string | null; origin: string; created_by: string | null }
 interface Decision { decision_id: number; campaign_name: string | null; decision: string; rationale: string | null; evidence: string | null; decided_on: string; origin: string }
 const STATUSES = ["todo", "in_progress", "blocked", "done"];
 
 function NewTask({ onDone }: { onDone: () => void }) {
-  const { meta, asOf } = useApp();
+  const { meta, asOf, isAdmin, user } = useApp();
   const [f, setF] = useState({ title: "", owner_id: "", due_date: asOf, priority: "medium", linked: "" });
+  const ownerOpts = isAdmin ? meta?.owners ?? [] : meta?.owners.filter((o) => o.owner_id === user?.owner_id) ?? [];
   const [err, setErr] = useState<string | null>(null);
   const linkOpts = [
     ...(meta?.campaigns.map((c) => ({ v: `campaign:${c.id}`, l: `Campaign · ${c.name}` })) ?? []),
@@ -19,7 +20,7 @@ function NewTask({ onDone }: { onDone: () => void }) {
   return (
     <div className="grid gap-2 md:grid-cols-[1fr_150px_150px_110px_200px_auto]">
       <input className={inputCls} placeholder="New task…" value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} />
-      <select className={inputCls} value={f.owner_id} onChange={(e) => setF({ ...f, owner_id: e.target.value })}><option value="">Owner…</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>
+      <select className={inputCls} value={f.owner_id} onChange={(e) => setF({ ...f, owner_id: e.target.value })}><option value="">{isAdmin ? "Owner…" : "Me"}</option>{ownerOpts.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>
       <input type="date" className={inputCls} value={f.due_date} onChange={(e) => setF({ ...f, due_date: e.target.value })} />
       <select className={inputCls} value={f.priority} onChange={(e) => setF({ ...f, priority: e.target.value })}>{["high", "medium", "low"].map((p) => <option key={p}>{p}</option>)}</select>
       <select className={inputCls} value={f.linked} onChange={(e) => setF({ ...f, linked: e.target.value })}><option value="">Link to…</option>{linkOpts.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}</select>
@@ -36,11 +37,15 @@ function NewTask({ onDone }: { onDone: () => void }) {
 }
 
 export default function Tasks() {
-  const { asOf, refresh, ownerName, meta } = useApp();
+  const { asOf, refresh, ownerName, meta, isAdmin, user, canEditTask } = useApp();
   const { data: tasks, error } = useData<Task[]>(() => "/api/tasks");
   const { data: decisions } = useData<Decision[]>(() => "/api/decisions");
   const [view, setView] = useState<"board" | "list">("board");
   const [ownerF, setOwnerF] = useState("");
+  const defaulted = useRef(false);
+  useEffect(() => {
+    if (user && !defaulted.current) { defaulted.current = true; if (!isAdmin && user.owner_id) setOwnerF(user.owner_id); }
+  }, [user, isAdmin]);
   if (!tasks) return <Loading error={error} />;
   const shown = tasks.filter((t) => !ownerF || t.owner_id === ownerF);
   const patch = async (id: number, body: Partial<Task>) => { await send(`/api/tasks/${id}`, "PATCH", body); refresh(); };
@@ -58,13 +63,14 @@ export default function Tasks() {
         <span className={overdue(t) ? "font-medium text-bad" : ""}>{t.due_date ? `due ${fmtDate(t.due_date)}` : "no due date"}{overdue(t) ? " · overdue" : ""}</span>
         {link(t) && <span>↳ {link(t)}</span>}
         {t.origin === "copilot" && <span className="text-accent">via Copilot</span>}
+        {t.created_by && <span>by @{t.created_by}</span>}
       </div>
-      <div className="mt-2 flex gap-1">
+      {canEditTask(t) && <div className="mt-2 flex gap-1">
         <select className={`${inputCls} py-0.5 text-xs`} value={t.status} onChange={(e) => patch(t.task_id, { status: e.target.value })}>{STATUSES.map((s) => <option key={s} value={s}>{s.replace("_", " ")}</option>)}</select>
-        <select className={`${inputCls} py-0.5 text-xs`} value={t.owner_id ?? ""} onChange={(e) => patch(t.task_id, { owner_id: e.target.value || null })}><option value="">Unassigned</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>
+        {isAdmin && <select className={`${inputCls} py-0.5 text-xs`} value={t.owner_id ?? ""} onChange={(e) => patch(t.task_id, { owner_id: e.target.value || null })}><option value="">Unassigned</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>}
         <input type="date" className={`${inputCls} py-0.5 text-xs`} value={t.due_date ?? ""} onChange={(e) => patch(t.task_id, { due_date: e.target.value || null })} />
         <Button variant="ghost" className="px-1.5 py-0.5 text-xs" title="Delete" onClick={async () => { await send(`/api/tasks/${t.task_id}`, "DELETE"); refresh(); }}>✕</Button>
-      </div>
+      </div>}
     </div>
   );
 
@@ -75,7 +81,7 @@ export default function Tasks() {
         desc={`Execution tracker for the sponsorship team. "Overdue" is judged against the selected date (${fmtDate(asOf)}). Tasks proposed by the Copilot appear here once you confirm them.`}
         right={
           <div className="flex gap-2">
-            <select className={`${inputCls} w-auto`} value={ownerF} onChange={(e) => setOwnerF(e.target.value)}><option value="">All owners</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>
+            <select className={`${inputCls} w-auto`} value={ownerF} onChange={(e) => setOwnerF(e.target.value)}><option value="">All owners</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}{o.owner_id === user?.owner_id ? " (me)" : ""}</option>)}</select>
             <Button onClick={() => setView(view === "board" ? "list" : "board")}>{view === "board" ? "List view" : "Board view"}</Button>
           </div>
         }
@@ -102,7 +108,7 @@ export default function Tasks() {
           </table>
         </Card>
       )}
-      <Card title="Decision log" subtitle="Scale / change / stop calls with the evidence at the time. Log from the Campaigns page or via the Copilot.">
+      <Card title="Decision log" subtitle={isAdmin ? "Scale / change / stop calls with the evidence at the time. Log from the Campaigns page or via the Copilot." : "Scale / change / stop calls made by the growth lead (admin), with the evidence at the time."}>
         {!decisions?.length ? <p className="text-sm text-muted">No decisions logged yet.</p> : (
           <ul className="space-y-2">{decisions.map((d) => (
             <li key={d.decision_id} className="rounded-lg border border-line p-2.5 text-sm">

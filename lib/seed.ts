@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Db } from "./db";
 import { schemaStatements } from "./db";
+import { seedUsersIfEmpty } from "./auth/users";
 
 type Rec = Record<string, unknown>;
 
@@ -9,6 +10,7 @@ function load(name: string): Rec[] {
   return JSON.parse(readFileSync(path.join(process.cwd(), "data", "seed", `${name}.json`), "utf8"));
 }
 
+/** Reset restores the dataset and app data but keeps login accounts (app_users). */
 /** Multi-row INSERT in chunks; only the listed columns are taken from each record. */
 async function insertRows(db: Db, table: string, cols: string[], rows: Rec[], map: Record<string, string> = {}) {
   const chunk = 400;
@@ -49,8 +51,8 @@ const SEED_TASKS = [
 export async function seedIfEmpty(db: Db) {
   for (const s of schemaStatements()) await db.query(s);
   const [{ n }] = await db.query<{ n: number }>("SELECT COUNT(*)::int AS n FROM brands");
-  if (Number(n) > 0) return;
-  await seedAll(db);
+  if (Number(n) === 0) await seedAll(db);
+  await seedUsersIfEmpty(db); // after owners exist; accounts are never touched by Reset
 }
 
 export async function resetAll(db: Db) {

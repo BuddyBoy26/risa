@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp, useData, send } from "@/components/app-context";
 import { Card, Badge, Tag, Loading, PageHeader, Button, inputCls } from "@/components/ui";
 import { inr, fmtDate } from "@/lib/format";
@@ -19,7 +19,8 @@ interface BrandDetail {
 }
 
 function DealDrawer({ deal, onClose }: { deal: Deal; onClose: () => void }) {
-  const { asOf, refresh } = useApp();
+  const { asOf, refresh, canEditDeal } = useApp();
+  const editable = canEditDeal(deal.owner_id);
   const { data: b } = useData<BrandDetail>((d) => `/api/brand?q=${deal.brand_id}&asOf=${d}`);
   const [stage, setStage] = useState(deal.stage);
   const [value, setValue] = useState(String(deal.confirmed_value_inr || deal.proposed_value_inr));
@@ -42,6 +43,9 @@ function DealDrawer({ deal, onClose }: { deal: Deal; onClose: () => void }) {
           </div>
           <Button variant="ghost" onClick={onClose}>✕</Button>
         </div>
+        {!editable ? (
+          <div className="mt-4 rounded-lg bg-panel-2 p-3 text-xs text-muted">Read-only: this deal belongs to {deal.owner_name}. Only the deal owner or an admin can change its stage or log cash.</div>
+        ) : (
         <div className="mt-4 space-y-2 rounded-lg bg-panel-2 p-3">
           <div className="text-xs font-medium text-muted">Update stage (effective end of {fmtDate(asOf)})</div>
           <div className="flex gap-2">
@@ -53,6 +57,7 @@ function DealDrawer({ deal, onClose }: { deal: Deal; onClose: () => void }) {
           {msg && <div className="text-xs text-muted">{msg}</div>}
           <p className="text-[11px] text-muted">Edits are appended to the deal&apos;s history, so snapshots before this date are unchanged.</p>
         </div>
+        )}
         {!b ? <p className="mt-4 text-sm text-muted">Loading brand…</p> : b.found && (
           <div className="mt-4 space-y-4 text-sm">
             <div><span className="text-muted">Qualification:</span> <Badge value={b.current_qualification ?? "unknown"} /> · <span className="text-muted">Brand owner:</span> {b.brand?.owner_name}</div>
@@ -76,9 +81,10 @@ function DealDrawer({ deal, onClose }: { deal: Deal; onClose: () => void }) {
 }
 
 function CashSection({ s }: { s: Snapshot }) {
-  const { asOf, refresh } = useApp();
-  const { data: receipts } = useData<{ receipt_id: number; opportunity_id: string; brand_name: string; amount_inr: number; received_on: string; note: string | null }[]>(() => "/api/cash");
+  const { asOf, refresh, canEditDeal, isAdmin } = useApp();
+  const { data: receipts } = useData<{ receipt_id: number; opportunity_id: string; brand_name: string; amount_inr: number; received_on: string; note: string | null; owner_id: string | null; created_by: string | null }[]>(() => "/api/cash");
   const confirmed = s.pipeline.deals.filter((d) => d.stage === "partner_confirmed");
+  const loggable = confirmed.filter((d) => canEditDeal(d.owner_id));
   const [opp, setOpp] = useState("");
   const [amt, setAmt] = useState("");
   const [date, setDate] = useState(asOf);
@@ -94,8 +100,8 @@ function CashSection({ s }: { s: Snapshot }) {
       </div>
       <div className="flex flex-wrap gap-2">
         <select className={`${inputCls} w-auto flex-1`} value={opp} onChange={(e) => { setOpp(e.target.value); const d = confirmed.find((x) => x.opportunity_id === e.target.value); if (d) setAmt(String(d.confirmed_value_inr - d.cash_received_inr)); }}>
-          <option value="">Confirmed deal…</option>
-          {confirmed.map((d) => <option key={d.opportunity_id} value={d.opportunity_id}>{d.brand_name}: {inr(d.confirmed_value_inr)} (received {inr(d.cash_received_inr)})</option>)}
+          <option value="">{isAdmin ? "Confirmed deal…" : "One of your confirmed deals…"}</option>
+          {loggable.map((d) => <option key={d.opportunity_id} value={d.opportunity_id}>{d.brand_name}: {inr(d.confirmed_value_inr)} (received {inr(d.cash_received_inr)})</option>)}
         </select>
         <input className={`${inputCls} w-32`} placeholder="Amount ₹" value={amt} onChange={(e) => setAmt(e.target.value.replace(/\D/g, ""))} />
         <input type="date" className={`${inputCls} w-auto`} value={date} onChange={(e) => setDate(e.target.value)} />
@@ -106,11 +112,11 @@ function CashSection({ s }: { s: Snapshot }) {
       {err && <div className="mt-1 text-xs text-bad">{err}</div>}
       {!!receipts?.length && (
         <table className="mt-3 w-full text-sm">
-          <thead className="text-left text-xs text-muted"><tr className="border-b border-line"><th className="py-1.5">Received</th><th>Brand</th><th>Amount</th><th /></tr></thead>
+          <thead className="text-left text-xs text-muted"><tr className="border-b border-line"><th className="py-1.5">Received</th><th>Brand</th><th>Amount</th><th>Logged by</th><th /></tr></thead>
           <tbody>{receipts.map((r) => (
             <tr key={r.receipt_id} className="num border-b border-line last:border-0">
-              <td className="py-1.5">{fmtDate(r.received_on)}</td><td>{r.brand_name}</td><td>{inr(r.amount_inr, { exact: true })}</td>
-              <td className="text-right"><Button variant="ghost" className="px-2 py-0.5 text-xs" onClick={async () => { await send(`/api/cash?id=${r.receipt_id}`, "DELETE"); refresh(); }}>Remove</Button></td>
+              <td className="py-1.5">{fmtDate(r.received_on)}</td><td>{r.brand_name}</td><td>{inr(r.amount_inr, { exact: true })}</td><td className="text-xs text-muted">{r.created_by ?? "–"}</td>
+              <td className="text-right">{canEditDeal(r.owner_id) && <Button variant="ghost" className="px-2 py-0.5 text-xs" onClick={async () => { await send(`/api/cash?id=${r.receipt_id}`, "DELETE"); refresh(); }}>Remove</Button>}</td>
             </tr>))}</tbody>
         </table>
       )}
@@ -119,9 +125,14 @@ function CashSection({ s }: { s: Snapshot }) {
 }
 
 export default function Pipeline() {
-  const { meta, asOf } = useApp();
+  const { meta, asOf, user, isAdmin } = useApp();
   const { data: s, error } = useData<Snapshot>((d) => `/api/snapshot?asOf=${d}`);
   const [owner, setOwner] = useState("");
+  // Members start on their own deals (they can still switch to "All owners" to see the team).
+  const defaulted = useRef(false);
+  useEffect(() => {
+    if (user && !defaulted.current) { defaulted.current = true; if (!isAdmin && user.owner_id) setOwner(user.owner_id); }
+  }, [user, isAdmin]);
   const [camp, setCamp] = useState("");
   const [sel, setSel] = useState<Deal | null>(null);
   const deals = useMemo(() => (s?.pipeline.deals ?? []).filter((d) => (!owner || d.owner_id === owner) && (!camp || d.campaign_id === camp)), [s, owner, camp]);
@@ -135,7 +146,7 @@ export default function Pipeline() {
         desc={`Every partner opportunity at its latest stage as of ${fmtDate(asOf)}. Click a deal to see its history and update its stage.`}
         right={
           <div className="flex gap-2">
-            <select className={`${inputCls} w-auto`} value={owner} onChange={(e) => setOwner(e.target.value)}><option value="">All owners</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}</option>)}</select>
+            <select className={`${inputCls} w-auto`} value={owner} onChange={(e) => setOwner(e.target.value)}><option value="">All owners</option>{meta?.owners.map((o) => <option key={o.owner_id} value={o.owner_id}>{o.owner_name}{o.owner_id === user?.owner_id ? " (me)" : ""}</option>)}</select>
             <select className={`${inputCls} w-auto`} value={camp} onChange={(e) => setCamp(e.target.value)}><option value="">All campaigns</option>{meta?.campaigns.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
           </div>
         }

@@ -1,6 +1,7 @@
 import { json } from "@/lib/api";
 import { getDb } from "@/lib/db";
 import { runCopilot } from "@/lib/copilot/run";
+import { currentUser } from "@/lib/auth/users";
 import type { Content } from "@google/genai";
 
 export const dynamic = "force-dynamic";
@@ -13,7 +14,9 @@ export async function POST(req: Request) {
     if (!message) return json({ error: "Empty message" }, 400);
     const asOf = /^\d{4}-\d{2}-\d{2}$/.test(body.asOf ?? "") ? body.asOf! : "2025-04-20";
     const db = await getDb();
-    return json(await runCopilot(db, { message: message.slice(0, 4000), history: Array.isArray(body.history) ? body.history : [], asOf }));
+    const me = await currentUser(db);
+    if (!me) return json({ error: "Not signed in" }, 401);
+    return json(await runCopilot(db, me, { message: message.slice(0, 4000), history: Array.isArray(body.history) ? body.history : [], asOf }));
   } catch (e) {
     const err = e as Error & { status?: number };
     const msg = err.message ?? String(e);

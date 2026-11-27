@@ -32,9 +32,10 @@ function DecisionForm({ c, onDone }: { c: Camp; onDone: () => void }) {
 }
 
 function BudgetCell({ c }: { c: Camp }) {
-  const { refresh } = useApp();
+  const { refresh, isAdmin } = useApp();
   const [edit, setEdit] = useState(false);
   const [v, setV] = useState(String(c.budget_inr ?? 0));
+  if (!isAdmin) return <span className="num">{inr(c.budget_inr)}</span>;
   if (!edit) return <button className="num underline decoration-dotted" title="Click to edit (simulated)" onClick={() => setEdit(true)}>{inr(c.budget_inr)}</button>;
   return (
     <span className="flex gap-1">
@@ -45,7 +46,7 @@ function BudgetCell({ c }: { c: Camp }) {
 }
 
 export default function Campaigns() {
-  const { refresh, meta } = useApp();
+  const { refresh, meta, isAdmin } = useApp();
   const { data: s, error } = useData<Snapshot>((d) => `/api/snapshot?asOf=${d}`);
   const [open, setOpen] = useState<string | null>(null);
   if (!s) return <Loading error={error} />;
@@ -66,14 +67,14 @@ export default function Campaigns() {
             {c.bottleneck && <p className="mt-1 text-xs text-muted">Biggest leak: {c.bottleneck.from} → {c.bottleneck.to} ({c.bottleneck.conversion_pct}%)</p>}
             <div className="mt-2 flex items-center justify-between text-xs text-muted">
               <span className="flex items-center gap-1">Cost / confirmed: {c.cost_per_confirmed_inr ? inr(c.cost_per_confirmed_inr) : "–"} <Tag kind="simulated" /></span>
-              <Button variant="ghost" className="px-2 py-0.5 text-xs" onClick={() => setOpen(open === c.campaign_id ? null : c.campaign_id)}>Log decision</Button>
+              {isAdmin && <Button variant="ghost" className="px-2 py-0.5 text-xs" onClick={() => setOpen(open === c.campaign_id ? null : c.campaign_id)}>Log decision</Button>}
             </div>
             {open === c.campaign_id && <DecisionForm c={c} onDone={() => { setOpen(null); refresh(); }} />}
           </Card>
         ))}
       </div>
 
-      <Card title="Stage-by-stage metrics" subtitle="Budgets and spend are simulated assumptions (the dataset has no spend). Click a budget to edit it; analytics update immediately." right={<Tag kind="simulated" />}>
+      <Card title="Stage-by-stage metrics" subtitle="Budgets and spend are simulated assumptions (the dataset has no spend). Admins can click a budget to edit it; analytics update immediately." right={<Tag kind="simulated" />}>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[1100px] text-sm">
             <thead className="text-left text-xs text-muted">

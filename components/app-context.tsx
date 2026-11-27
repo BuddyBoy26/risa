@@ -1,7 +1,10 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 
+export interface User { user_id: number; username: string; display_name: string; role: "admin" | "member"; owner_id: string | null }
+
 export interface Meta {
+  user: User;
   db: "neon" | "pglite";
   copilot_enabled: boolean;
   history_start: string;
@@ -23,6 +26,12 @@ interface Ctx {
   /** Call after any write so every view (and the Copilot) re-reads the data. */
   refresh: () => void;
   ownerName: (id: string | null | undefined) => string;
+  user: User | null;
+  isAdmin: boolean;
+  /** UI mirror of the server rules (the server enforces them regardless). */
+  canEditDeal: (dealOwnerId: string | null | undefined) => boolean;
+  canEditTask: (t: { owner_id: string | null; created_by?: string | null }) => boolean;
+  signOut: () => Promise<void>;
 }
 
 const AppCtx = createContext<Ctx | null>(null);
@@ -33,12 +42,15 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [version, setVersion] = useState(0);
 
   useEffect(() => {
-    fetch("/api/meta").then((r) => r.json()).then((m: Meta) => {
+    fetch("/api/meta").then((r) => {
+      if (r.status === 401) { window.location.href = "/login"; throw new Error("signed out"); }
+      return r.json();
+    }).then((m: Meta) => {
       setMeta(m);
       let saved: string | null = null;
       try { saved = localStorage.getItem("sgc.asOf"); } catch {}
       setAsOfState((cur) => cur || (saved && /^\d{4}-\d{2}-\d{2}$/.test(saved) ? saved : m.history_end));
-    });
+    }).catch(() => {});
   }, [version]);
 
   const setAsOf = useCallback((d: string) => {
@@ -48,7 +60,17 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const refresh = useCallback(() => setVersion((v) => v + 1), []);
   const ownerName = useCallback((id: string | null | undefined) => meta?.owners.find((o) => o.owner_id === id)?.owner_name ?? (id ? id : "Unassigned"), [meta]);
 
-  return <AppCtx.Provider value={{ asOf, setAsOf, meta, version, refresh, ownerName }}>{children}</AppCtx.Provider>;
+  const user = meta?.user ?? null;
+  const isAdmin = user?.role === "admin";
+  const canEditDeal = useCallback((o: string | null | undefined) => isAdmin || (!!user?.owner_id && o === user.owner_id), [isAdmin, user]);
+  const canEditTask = useCallback((t: { owner_id: string | null; created_by?: string | null }) => isAdmin || (!!user && (t.owner_id === user.owner_id || t.created_by === user.username)), [isAdmin, user]);
+  const signOut = useCallback(async () => {
+    try { if (user) localStorage.removeItem(`sgc.chat.${user.username}`); } catch {}
+    await fetch("/api/auth/logout", { method: "POST" });
+    window.location.href = "/login";
+  }, [user]);
+
+  return <AppCtx.Provider value={{ asOf, setAsOf, meta, version, refresh, ownerName, user, isAdmin, canEditDeal, canEditTask, signOut }}>{children}</AppCtx.Provider>;
 }
 
 export function useApp() {
@@ -69,6 +91,7 @@ export function useData<T>(url: (asOf: string) => string | null) {
     fetch(target).then(async (r) => {
       const j = await r.json();
       if (!live) return;
+      if (r.status === 401) { window.location.href = "/login"; return; }
       if (!r.ok) setError(j.error ?? "Request failed");
       else { setData(j); setError(null); }
     }).catch((e) => live && setError(String(e)));

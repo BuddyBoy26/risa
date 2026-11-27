@@ -3,9 +3,10 @@ import { loadDataset } from "@/lib/data";
 import { RULE_TEXT, RULES } from "@/lib/rules";
 import { STAGE_WIN_PROB, istDate } from "@/lib/metrics";
 export const dynamic = "force-dynamic";
-export const GET = handle(async (db) => {
+export const GET = handle(async (db, me) => {
   const ds = await loadDataset(db);
   return {
+    user: me,
     db: db.kind,
     copilot_enabled: Boolean(process.env.GEMINI_API_KEY),
     event: ds.event,

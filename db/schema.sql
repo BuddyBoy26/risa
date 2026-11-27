@@ -153,3 +153,24 @@ CREATE OR REPLACE VIEW v_qualification_history AS
   SELECT DISTINCT ON (history_id) * FROM qualification_history ORDER BY history_id, row_id;
 CREATE OR REPLACE VIEW v_opportunity_history AS
   SELECT DISTINCT ON (history_id) * FROM opportunity_history ORDER BY history_id, row_id;
+
+-- ---------- Accounts & audit ----------
+-- Login accounts. A member is linked to an owner (T01..) and works on that owner's deals and tasks.
+CREATE TABLE IF NOT EXISTS app_users (
+  user_id SERIAL PRIMARY KEY,
+  username TEXT NOT NULL UNIQUE,
+  display_name TEXT NOT NULL,
+  password_hash TEXT NOT NULL,              -- scrypt$<salt>$<hash>
+  role TEXT NOT NULL CHECK (role IN ('admin', 'member')),
+  owner_id TEXT,
+  active BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TEXT NOT NULL,
+  last_login_at TEXT
+);
+
+-- Who made each app-side change (username). Added with IF NOT EXISTS so older databases upgrade in place.
+ALTER TABLE tasks ADD COLUMN IF NOT EXISTS created_by TEXT;
+ALTER TABLE cash_receipts ADD COLUMN IF NOT EXISTS created_by TEXT;
+ALTER TABLE decisions ADD COLUMN IF NOT EXISTS created_by TEXT;
+ALTER TABLE opportunity_history ADD COLUMN IF NOT EXISTS changed_by TEXT;
+ALTER TABLE opportunity_history ADD COLUMN IF NOT EXISTS changed_at TEXT;

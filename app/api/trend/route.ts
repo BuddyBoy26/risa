@@ -2,7 +2,7 @@ import { handle } from "@/lib/api";
 import { loadDataset } from "@/lib/data";
 import { trend, istDate } from "@/lib/metrics";
 export const dynamic = "force-dynamic";
-export const GET = handle(async (db, req: Request) => {
+export const GET = handle(async (db, _me, req: Request) => {
   const ds = await loadDataset(db);
   const p = new URL(req.url).searchParams;
   const to = p.get("to") ?? istDate(ds.event.history_end);

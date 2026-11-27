@@ -33,7 +33,8 @@ const cases: [string, Record<string, unknown>][] = [
 
 (async () => {
   const db = await getDb();
-  const ctx = await makeToolCtx(db, "2025-04-20");
+  // Tools run as a synthetic admin here (no login in scripts).
+  const ctx = await makeToolCtx(db, { user_id: 0, username: "test-script", display_name: "Test script", role: "admin", owner_id: null }, "2025-04-20");
   const names = new Set(cases.map((c) => c[0]));
   for (const t of TOOLS) if (!names.has(t.name)) console.log("UNTESTED TOOL", t.name);
   for (const [name, args] of cases) {
