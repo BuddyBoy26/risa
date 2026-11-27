@@ -6,7 +6,7 @@ The command center for **Challenge B: Sponsorship Growth** of the RISA Labs Grow
 - A management tool: the deal pipeline, cash collection, tasks and a decision log.
 - An embedded AI Copilot (Gemini) that answers from the live app data and turns its findings into tasks, after you confirm.
 
-> Part 1 (the 3-slide strategy) is a separate deliverable. Its research, funnel math and prioritization go in the **Strategy** section at the end of this file.
+> Part 1 (the 3-slide strategy) is a separate PDF. Its research, funnel math and prioritization are in the **Strategy** section at the end of this file.
 
 ---
 
@@ -176,6 +176,75 @@ npx tsc --noEmit && npm run lint
 
 Next.js 15, React 19, TypeScript, Tailwind CSS 4, Recharts, zod, `@neondatabase/serverless`, `@electric-sql/pglite`, `@google/genai`, and pandas/openpyxl (a one-off conversion of the xlsx to JSON seed files). Built with the help of Claude Code. All code was reviewed, type-checked and tested as described above.
 
-## Strategy (Part 1): to be completed
+## Strategy (Part 1)
 
-Mumbai choice, sponsor segments, the base and stretch funnel model, the five ranked ideas with prioritization, and the scale/change/stop thresholds. These link to the rules implemented in `lib/rules.ts`.
+The three slides (exported as PDF) summarise this section. **Goal: sponsorship cash collected before the fest**, not confirmed value. Evidence = the CampusFest 2025 sponsor dataset (synthetic); everything else is labelled as an assumption.
+
+### Why Mumbai
+India's advertising and brand-marketing hub. The marketing decision-makers of the brands we sell to are a meeting away, and the city's dense college base is the 18–24 audience sponsors pay to reach. (Qualitative; no external statistics are used in the model.)
+
+### What last year's data says (evidence)
+
+| Channel group | Brands reached | Meetings | Proposals | Signed | Cash deals / value |
+|---|---|---|---|---|---|
+| Warm referrals (SC02 partner intros, SC05 creators) | 27 | 23 (85%) | 18 (78%) | 17 (94% of proposals) | 14 / ₹13.65L |
+| Inbound form (SC04) | 17 | 13 (76%) | 7 (54%) | 7 (100%) | 6 / ₹6.35L |
+| Cold (SC01 email, SC03 LinkedIn, SC06 revival) | 141 | 24 (17%) | 21 (88%) | 0 (0%) | 0 |
+
+- Overall funnel: 180 brands reached → 60 meetings → 46 proposals → 24 signed, ₹22.4L confirmed, of which ₹2.4L is in-kind (4 deals). **Cash-type confirmed value: ₹20.0L; cash logged as received: ₹0.**
+- Deal size: average ₹93k, median ₹95k, range ₹35k–₹2L; cash deals average ₹1.0L.
+- Speed: median 10 days from opportunity to signature, 5 days from proposal. 7 signings in February, 16 in March, 1 in April (fest 12 April).
+- Sponsor fit: food & beverage, mobility and consumer products account for 16 of 24 signings; media brands lost 6 of 10 deals.
+
+### Who we sell to
+Mumbai brands whose marketing targets 18–24s, in the categories that converted (F&B, mobility, consumer products), buying sampling, creator content or campus hiring reach, and able to pay cash before the fest. Barter and media-swap deals are deprioritised because they don't add cash.
+
+### Target model (assumptions)
+
+Per channel: prospects × meeting rate × proposal rate × win rate = signed deals; × cash share × average cash deal = cash contracted; × collection rate = cash collected before the fest. Rates are last year's, discounted 10–35 points; cold gets a small, capped test instead of last year's 0%.
+
+| Lane | Base: prospects / meet / propose / win | Signed | Stretch: prospects / meet / propose / win | Signed |
+|---|---|---|---|---|
+| Warm referrals | 60 / 70% / 70% / 65% | 19.1 | 90 / 75% / 75% / 70% | 35.4 |
+| Inbound | 35 / 65% / 50% / 75% | 8.5 | 50 / 70% / 55% / 80% | 15.4 |
+| Targeted outbound | 60 / 15% / 60% / 15% | 0.8 | 80 / 15% / 60% / 25% | 1.8 |
+| **Total** | 155 prospects → 73.8 meetings → 46.2 proposals | **28.5** | 220 → 114.5 → 77.1 | **52.6** |
+
+| | Base | Stretch |
+|---|---|---|
+| Cash share of deals (last year 83%) | 85% | 90% |
+| Average cash deal (last year ₹1.0L) | ₹1.0L | ₹1.25L (one ₹8L title + four ₹3L associates, the rest at ~₹0.93L) |
+| Cash contracted | ₹24.2L | ₹59.2L |
+| Collection before the fest (50% due on signing, balance 14 days pre-fest) | 85% | 92% |
+| **Cash collected before the fest** | **₹20.6L** | **₹54.5L** |
+
+Capacity check: base needs 46 proposals in a 12-week window, about 12 per owner across four owners (last year about 19 each). Closing is fast, so sourcing, not closing, is the constraint.
+
+### Five ranked bets
+
+Contributions are cash collected: base economics give ₹72,250 per signed deal (0.85 × ₹1.0L × 0.85), stretch ₹1,03,500 (0.90 × ₹1.25L × 0.92). Prioritisation score = stretch ₹L × confidence ÷ team-weeks.
+
+| Rank | Bet | Base → stretch (₹L) | Confidence | Team-weeks | Score | Budget, timeline |
+|---|---|---|---|---|---|---|
+| 1 | Tiered packages (₹8L / ₹3L / ₹1L) + 50% on signing, 5% early-pay discount | +8.9 on base volume; 16.4 of stretch | 0.5 (no direct evidence) | 2 | 4.1 | ₹15k + discount, weeks 0–2 |
+| 2 | Inbound sponsor engine: page with audience proof + category exclusivity | 6.2 → 15.9 | 0.7 (inbound 7 of 7) | 5 | 2.2 | ₹30k, weeks 1–9 |
+| 3 | Partner referral engine: 2 intros from each of last year's 24 partners | 8.1 → 20.4 | 0.8 (intros 8 of 9) | 8 | 2.0 | ₹25k, weeks 1–8 |
+| 4 | Creator and ambassador referrals, fee paid only on cash | 5.8 → 16.3 | 0.7 (creators 9 of 9) | 8 | 1.4 | ₹40k + 5% fee, weeks 1–10 |
+| 5 | Targeted outbound test, capped at 60–80 brands | 0.6 → 1.9 | 0.2 (cold 0 of 21) | 4 | 0.1 | ₹10k, weeks 2–5 |
+
+Lane rows sum to the totals (rounded). Bet 1 is a multiplier on bets 2–5, so it ships first. Bets 2–4 overlap, so a brand counts once, under its first source. Fixed budget is ₹1.2L plus success fees.
+
+**Rejected:** mass cold email (91 brands, 0 signed), LinkedIn InMail at volume (37 brands, 0 signed), reviving dead conversations (10 deals, 0 signed), and barter deals (not cash).
+
+### Scale / change / stop
+
+Campaign-level rules are implemented in `lib/rules.ts` and drive the Command Center's "Needs attention" list, the Campaigns status and the Copilot:
+
+- **Too early:** ≤ 2 opportunities and ≤ 19 brands reached.
+- **Scale:** ≥ 3 confirmed and opportunity → confirmed ≥ 50%.
+- **Stop:** ≥ 8 opportunities with 0 confirmed.
+- **Change:** ≥ 3 opportunities under 20% conversion, or reply rate under 10% after 30+ brands reached.
+
+Each bet also has a leading indicator read by week 3: tier mix and win rate of the first 20 proposals; form fills per week; intros per ask; referrals per creator; reply rate after 30 brands. Slide 3 lists each bet's thresholds. Program guardrail: if under 50% of contracted cash is in four weeks before the fest, the whole team switches to collections.
+
+The model's arithmetic was checked with a script against the dataset (`npm run check:metrics` gives the funnel; channel splits were computed from `data/seed`).
