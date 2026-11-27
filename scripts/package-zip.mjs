@@ -22,7 +22,9 @@ const files = execFileSync("git", ["ls-files", "-co", "--exclude-standard"], { e
   .split("\n").filter(Boolean)
   .filter((f) => !/\.(pptx|ppt|key|pdf|docx)$/i.test(f) && !f.startsWith("submission/") && existsSync(f));
 
-rmSync(outDir, { recursive: true, force: true });
+// Only this zip and its staging folder: other files in submission/ (e.g. drafts) are kept.
+rmSync(stage, { recursive: true, force: true });
+rmSync(zip, { force: true });
 mkdirSync(stage, { recursive: true });
 for (const f of files) {
   mkdirSync(path.dirname(path.join(stage, f)), { recursive: true });

@@ -2,16 +2,20 @@
 
 Challenge B (sponsorship cash), Mumbai. This zip is the complete working product: the analytics dashboard, the management tool and the AI Copilot, plus its database. Nothing needs to be hosted or signed up for, apart from a Gemini key for the Copilot.
 
-## Quick start (about 3 minutes)
+## Quick start (about 5 minutes, mostly one-time)
 
 Requirements: **Node.js 20 or newer** (`node -v`).
 
 ```bash
 npm install
-npm run dev
+npm run demo
 ```
 
-Open **http://localhost:3000** and sign in with one of the accounts below. The first page load compiles the app, so it can take a minute.
+`npm run demo` builds the app once (1–3 minutes), then serves it. When it prints **Ready**, open **http://localhost:3000** and sign in with one of the accounts below. After that, pages load in under a second. Next time, `npm start` skips the build.
+
+Use `npm run dev` only to edit code. It compiles each page on first visit, which can take a minute or more per page on a slower machine.
+
+**Run only one copy at a time.** The database allows one running app; a second copy shows an "already in use" message. Stop the app with **Ctrl+C**, which closes the database cleanly.
 
 ### AI Copilot key
 The Copilot uses Google Gemini. Create a free key at https://aistudio.google.com/apikey and put it in a file named `.env.local` next to `package.json`:

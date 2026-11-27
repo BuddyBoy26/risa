@@ -1,4 +1,4 @@
-import { cpSync, existsSync, readdirSync, readFileSync, renameSync, rmSync } from "node:fs";
+import { cpSync, existsSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 /**
@@ -27,12 +27,35 @@ const g = globalThis as unknown as {
 export const SNAPSHOT_PATH = path.join(process.cwd(), "data", "db-snapshot.tgz");
 
 /**
+ * PGlite is single-process: two running copies of the app on one folder (e.g. two `npm run dev`)
+ * would both write to it and corrupt it. A `<dir>.lock` file holds the owner's PID; a dead owner's lock is ignored.
+ */
+function claimLock(dir: string) {
+  const lock = `${dir}.lock`;
+  if (existsSync(lock)) {
+    const pid = Number(readFileSync(lock, "utf8").trim());
+    let alive = false;
+    if (pid && pid !== process.pid) {
+      try { process.kill(pid, 0); alive = true; } catch { alive = false; }
+    }
+    if (alive) {
+      throw new Error(`The database is already in use by another running copy of this app (process ${pid}). Stop that one first (Ctrl+C in its terminal), then reload.`);
+    }
+  }
+  writeFileSync(lock, String(process.pid));
+  process.once("exit", () => {
+    try { if (readFileSync(lock, "utf8").trim() === String(process.pid)) rmSync(lock); } catch {}
+  });
+}
+
+/**
  * Opens the embedded database folder. A missing or empty folder is restored from the snapshot (if any).
  * A folder that won't open (e.g. the process was killed mid-write) is moved aside, not deleted, and rebuilt,
  * so the app always starts. Ctrl+C / termination closes the database cleanly.
  */
 async function openPglite(dir: string) {
   const { PGlite } = await import("@electric-sql/pglite");
+  claimLock(dir);
   const fresh = () => !existsSync(dir) || readdirSync(dir).length === 0;
   const create = async () => {
     const snap = existsSync(SNAPSHOT_PATH) ? new Blob([readFileSync(SNAPSHOT_PATH)]) : undefined;

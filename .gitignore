@@ -50,3 +50,5 @@ next-env.d.ts
 *.pptx
 .pglite-data.broken-*
 /data/db-snapshot.tgz
+.pglite-data.lock
+.pglite-test.lock

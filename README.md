@@ -132,9 +132,12 @@ Requirements: Node 20+.
 
 ```bash
 npm install
-cp .env.example .env.local     # then fill in the values
-npm run dev                    # http://localhost:3000
+cp .env.example .env.local     # then fill in the values (only GEMINI_API_KEY matters locally)
+npm run demo                   # production build once, then serve at http://localhost:3000 (fast)
+npm run dev                    # for editing code: compiles each page on first visit (slow at first)
 ```
+
+Only one copy may run on the embedded database at a time (`.pglite-data.lock` guards it). Stop with Ctrl+C so the database closes cleanly. The UI uses system fonts, so building and running need no internet.
 
 | Variable | Purpose |
 |---|---|
