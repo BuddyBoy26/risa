@@ -1,0 +1,524 @@
+[
+ {
+  "source_table": "event.csv",
+  "field": "event_name",
+  "data_type": "text",
+  "meaning": "Fictional event display name."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "history_start",
+  "data_type": "date",
+  "meaning": "First covered snapshot date."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "history_end",
+  "data_type": "date",
+  "meaning": "Last covered snapshot date."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "event_starts_at",
+  "data_type": "datetime",
+  "meaning": "Planned event opening timestamp in IST."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "event_ends_at",
+  "data_type": "datetime",
+  "meaning": "Planned event closing timestamp in IST."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "timezone",
+  "data_type": "text",
+  "meaning": "Timezone for selected-day snapshots."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "currency",
+  "data_type": "text",
+  "meaning": "Currency used for marketing spend and reported sponsor values."
+ },
+ {
+  "source_table": "event.csv",
+  "field": "fictional",
+  "data_type": "boolean",
+  "meaning": "All source records are synthetic."
+ },
+ {
+  "source_table": "targets.csv",
+  "field": "effective_at",
+  "data_type": "datetime",
+  "meaning": "This full version of the targets takes effect at this timestamp."
+ },
+ {
+  "source_table": "targets.csv",
+  "field": "qualified_brands_goal",
+  "data_type": "number",
+  "meaning": "Target brands whose latest qualification is qualified."
+ },
+ {
+  "source_table": "targets.csv",
+  "field": "confirmed_partnerships_goal",
+  "data_type": "number",
+  "meaning": "Target opportunities whose latest stage is partner_confirmed."
+ },
+ {
+  "source_table": "targets.csv",
+  "field": "target_version",
+  "data_type": "text",
+  "meaning": "Readable label for the dated target plan."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "industry",
+  "data_type": "text",
+  "meaning": "Broad business category of the fictional brand."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "owner_name",
+  "data_type": "text",
+  "meaning": "Readable name of the responsible festival team member."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "created_at",
+  "data_type": "datetime",
+  "meaning": "First existence of this static source record, in ISO 8601 India time."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "brands.csv",
+  "field": "owner_id",
+  "data_type": "text",
+  "meaning": "Stable team identity; readable owner_name is supplied in the same row where applicable."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "contact_name",
+  "data_type": "text",
+  "meaning": "Readable fictional person name. People with the same name may have different contact_id values."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "job_title",
+  "data_type": "text",
+  "meaning": "Fictional contact role at the brand."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "created_at",
+  "data_type": "datetime",
+  "meaning": "First existence of this static source record, in ISO 8601 India time."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "contact_id",
+  "data_type": "text",
+  "meaning": "Stable person identity. One brand can have several people."
+ },
+ {
+  "source_table": "contacts.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "campaign_name",
+  "data_type": "text",
+  "meaning": "Readable sponsorship acquisition campaign label."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "channel",
+  "data_type": "text",
+  "meaning": "Acquisition channel: email, linkedin, introduction or web_inbound."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "objective",
+  "data_type": "text",
+  "meaning": "Business aim of this acquisition campaign."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "audience",
+  "data_type": "text",
+  "meaning": "Intended audience for the campaign."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "owner_name",
+  "data_type": "text",
+  "meaning": "Readable name of the responsible festival team member."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "planned_start_at",
+  "data_type": "datetime",
+  "meaning": "Planned start time, not evidence that an outreach or outcome occurred."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "planned_end_at",
+  "data_type": "datetime",
+  "meaning": "Planned end time, not a realized result."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "created_at",
+  "data_type": "datetime",
+  "meaning": "First existence of this static source record, in ISO 8601 India time."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "sponsor_campaign_id",
+  "data_type": "text",
+  "meaning": "Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs."
+ },
+ {
+  "source_table": "sponsor_campaigns.csv",
+  "field": "owner_id",
+  "data_type": "text",
+  "meaning": "Stable team identity; readable owner_name is supplied in the same row where applicable."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "contact_name",
+  "data_type": "text",
+  "meaning": "Readable fictional person name. People with the same name may have different contact_id values."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "campaign_name",
+  "data_type": "text",
+  "meaning": "Readable sponsorship acquisition campaign label."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "channel",
+  "data_type": "text",
+  "meaning": "Acquisition channel: email, linkedin, introduction or web_inbound."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "event_type",
+  "data_type": "text",
+  "meaning": "One event: outreach_sent, delivered, replied, meeting_booked, meeting_held, opt_out, introduction_received or web_inbound."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "outcome",
+  "data_type": "text",
+  "meaning": "Recorded result: sent/delivered; replied classification positive/neutral/not_interested/wrong_contact; scheduled/attended; do_not_contact; introduced/interest_submitted."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "summary",
+  "data_type": "text",
+  "meaning": "Fictional source note describing the observed event and its limit."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "occurred_at",
+  "data_type": "datetime",
+  "meaning": "Actual event timestamp in ISO 8601 India time. Include only when <= selected cutoff."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "interaction_id",
+  "data_type": "text",
+  "meaning": "Stable event identity. Identical copies with this same ID are import retries."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "attempt_id",
+  "data_type": "text",
+  "meaning": "One source touch/attempt and its follow-on events. A repeat outreach uses a new attempt ID."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "origin_interaction_id",
+  "data_type": "text",
+  "meaning": "ID of the root source-touch event for a delivery/response/meeting/opt-out. Blank on the root event itself."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "contact_id",
+  "data_type": "text",
+  "meaning": "Stable person identity. One brand can have several people."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "sponsor_campaign_id",
+  "data_type": "text",
+  "meaning": "Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs."
+ },
+ {
+  "source_table": "sponsor_interactions.csv",
+  "field": "owner_id",
+  "data_type": "text",
+  "meaning": "Stable team identity; readable owner_name is supplied in the same row where applicable."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "qualification_status",
+  "data_type": "text",
+  "meaning": "Current assessed brand state at effective_at: unreviewed, engaged, qualified, unqualified or dormant."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "reason",
+  "data_type": "text",
+  "meaning": "Source explanation of the assessment; contact interest alone need not imply brand qualification."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "source_campaign_name",
+  "data_type": "text",
+  "meaning": "Readable label for the acquisition source underlying this assessment."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "effective_at",
+  "data_type": "datetime",
+  "meaning": "When this full-state version became effective. Use latest version <= selected India end-of-day; do not sum history states."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "history_id",
+  "data_type": "text",
+  "meaning": "Stable version identity. Same ID with an identical payload is an import retry."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "brand_qualification_history.csv",
+  "field": "sponsor_campaign_id",
+  "data_type": "text",
+  "meaning": "Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "opportunity_name",
+  "data_type": "text",
+  "meaning": "Readable opportunity label. A brand may have several distinct opportunities."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "primary_contact_name",
+  "data_type": "text",
+  "meaning": "Readable label for the primary contact attached at opportunity creation."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "originating_campaign_name",
+  "data_type": "text",
+  "meaning": "Acquisition campaign recorded as the source at opportunity creation; later channel overlap does not overwrite it."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "support_type",
+  "data_type": "text",
+  "meaning": "Proposed sponsorship consideration: cash or in_kind. This is not bank-receipt evidence."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "created_at",
+  "data_type": "datetime",
+  "meaning": "First existence of this static source record, in ISO 8601 India time."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "opportunity_id",
+  "data_type": "text",
+  "meaning": "Stable identity of one potential partnership, distinct from the brand."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "primary_contact_id",
+  "data_type": "text",
+  "meaning": "Stable person ID for the opportunity primary contact; joins contacts.contact_id."
+ },
+ {
+  "source_table": "opportunities.csv",
+  "field": "sponsor_campaign_id",
+  "data_type": "text",
+  "meaning": "Stable sponsorship acquisition campaign identity (SC prefix); distinct from attendee campaign IDs."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "opportunity_name",
+  "data_type": "text",
+  "meaning": "Readable opportunity label. A brand may have several distinct opportunities."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "stage",
+  "data_type": "text",
+  "meaning": "Full-state opportunity stage: prospecting, contacted, proposal_sent, negotiating, partner_confirmed, lost or withdrawn."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "proposed_value_inr",
+  "data_type": "number",
+  "meaning": "Optional face-value estimate in whole INR for this opportunity, including agreed in-kind value where relevant. No tax or cash receipt model."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "confirmed_value_inr",
+  "data_type": "number",
+  "meaning": "Optional simple confirmed partnership value at this version. Zero unless stage is partner_confirmed; not cash collected."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "owner_name",
+  "data_type": "text",
+  "meaning": "Readable name of the responsible festival team member."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "effective_at",
+  "data_type": "datetime",
+  "meaning": "When this full-state version became effective. Use latest version <= selected India end-of-day; do not sum history states."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "history_id",
+  "data_type": "text",
+  "meaning": "Stable version identity. Same ID with an identical payload is an import retry."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "opportunity_id",
+  "data_type": "text",
+  "meaning": "Stable identity of one potential partnership, distinct from the brand."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "opportunity_history.csv",
+  "field": "owner_id",
+  "data_type": "text",
+  "meaning": "Stable team identity; readable owner_name is supplied in the same row where applicable."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "brand_name",
+  "data_type": "text",
+  "meaning": "Readable fictional brand label. Join with brand_id, since labels are not primary keys."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "opportunity_name",
+  "data_type": "text",
+  "meaning": "Readable opportunity label. A brand may have several distinct opportunities."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "attendee_campaign_name",
+  "data_type": "text",
+  "meaning": "Readable attendee acquisition campaign label from the separate attendee dataset."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "activation_note",
+  "data_type": "text",
+  "meaning": "Source description of the sponsor-to-attendee-campaign association and its causal limit."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "linked_at",
+  "data_type": "datetime",
+  "meaning": "When the activation association became effective, in ISO 8601 India time."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "activation_id",
+  "data_type": "text",
+  "meaning": "Stable identity of this cross-dataset association."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "brand_id",
+  "data_type": "text",
+  "meaning": "Stable sponsor brand identity; shared across contacts, outreach and opportunities."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "opportunity_id",
+  "data_type": "text",
+  "meaning": "Stable identity of one potential partnership, distinct from the brand."
+ },
+ {
+  "source_table": "sponsor_activations.csv",
+  "field": "attendee_campaign_id",
+  "data_type": "text",
+  "meaning": "Stable C-prefixed campaign identity to join the attendee acquisition dataset."
+ }
+]

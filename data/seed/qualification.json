@@ -1,0 +1,4342 @@
+[
+ {
+  "brand_name": "Lumen Living",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-17T18:00:00+05:30",
+  "history_id": "BQ0296",
+  "brand_id": "A122",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-15T11:20:00+05:30",
+  "history_id": "BQ0194",
+  "brand_id": "A072",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-14T08:30:00+05:30",
+  "history_id": "BQ0396",
+  "brand_id": "A165",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Mosaic Mobility",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-15T11:20:00+05:30",
+  "history_id": "BQ0008",
+  "brand_id": "A003",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Nimble Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-27T08:30:00+05:30",
+  "history_id": "BQ0335",
+  "brand_id": "A141",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Kindred Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-01T18:00:00+05:30",
+  "history_id": "BQ0268",
+  "brand_id": "A109",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-21T12:00:00+05:30",
+  "history_id": "BQ0146",
+  "brand_id": "A052",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Daybreak Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T12:00:00+05:30",
+  "history_id": "BQ0110",
+  "brand_id": "A038",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-02T08:30:00+05:30",
+  "history_id": "BQ0092",
+  "brand_id": "A032",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-04T18:00:00+05:30",
+  "history_id": "BQ0192",
+  "brand_id": "A071",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T11:20:00+05:30",
+  "history_id": "BQ0109",
+  "brand_id": "A038",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-23T11:20:00+05:30",
+  "history_id": "BQ0044",
+  "brand_id": "A015",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Evergreen Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-13T08:30:00+05:30",
+  "history_id": "BQ0141",
+  "brand_id": "A051",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-18T11:20:00+05:30",
+  "history_id": "BQ0068",
+  "brand_id": "A023",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Meadow Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-05T18:00:00+05:30",
+  "history_id": "BQ0314",
+  "brand_id": "A131",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-11T08:30:00+05:30",
+  "history_id": "BQ0118",
+  "brand_id": "A042",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Evergreen Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-08T11:20:00+05:30",
+  "history_id": "BQ0140",
+  "brand_id": "A050",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-28T08:30:00+05:30",
+  "history_id": "BQ0402",
+  "brand_id": "A167",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Kindred Threads",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-12T18:00:00+05:30",
+  "history_id": "BQ0282",
+  "brand_id": "A115",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Active",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-23T12:00:00+05:30",
+  "history_id": "BQ0357",
+  "brand_id": "A150",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Evergreen Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-15T12:00:00+05:30",
+  "history_id": "BQ0143",
+  "brand_id": "A051",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Cedar Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0081",
+  "brand_id": "A027",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Pebble Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-17T11:20:00+05:30",
+  "history_id": "BQ0378",
+  "brand_id": "A158",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Aster Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-28T08:30:00+05:30",
+  "history_id": "BQ0019",
+  "brand_id": "A007",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Meadow Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-08T08:30:00+05:30",
+  "history_id": "BQ0324",
+  "brand_id": "A136",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Juniper Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-23T08:30:00+05:30",
+  "history_id": "BQ0255",
+  "brand_id": "A102",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-18T08:30:00+05:30",
+  "history_id": "BQ0150",
+  "brand_id": "A054",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Daybreak Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-23T08:30:00+05:30",
+  "history_id": "BQ0124",
+  "brand_id": "A044",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-17T11:20:00+05:30",
+  "history_id": "BQ0038",
+  "brand_id": "A013",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-16T08:30:00+05:30",
+  "history_id": "BQ0423",
+  "brand_id": "A176",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Kindred Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-21T08:30:00+05:30",
+  "history_id": "BQ0265",
+  "brand_id": "A108",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-17T11:20:00+05:30",
+  "history_id": "BQ0367",
+  "brand_id": "A154",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Kindred Living",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-23T12:00:00+05:30",
+  "history_id": "BQ0276",
+  "brand_id": "A112",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-21T08:30:00+05:30",
+  "history_id": "BQ0232",
+  "brand_id": "A091",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-31T08:30:00+05:30",
+  "history_id": "BQ0022",
+  "brand_id": "A008",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Bramble Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-26T08:30:00+05:30",
+  "history_id": "BQ0067",
+  "brand_id": "A023",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-16T08:30:00+05:30",
+  "history_id": "BQ0286",
+  "brand_id": "A118",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Active",
+  "qualification_status": "qualified",
+  "reason": "Correct decision maker confirmed partnership fit after a colleague redirected the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-09T12:00:00+05:30",
+  "history_id": "BQ0166",
+  "brand_id": "A060",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-10T11:20:00+05:30",
+  "history_id": "BQ0059",
+  "brand_id": "A020",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Evergreen Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-25T08:30:00+05:30",
+  "history_id": "BQ0152",
+  "brand_id": "A055",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Aster Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-01-24T08:30:00+05:30",
+  "history_id": "BQ0034",
+  "brand_id": "A012",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Daybreak Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-04T08:30:00+05:30",
+  "history_id": "BQ0105",
+  "brand_id": "A037",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Bramble Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T12:00:00+05:30",
+  "history_id": "BQ0078",
+  "brand_id": "A026",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Threads",
+  "qualification_status": "engaged",
+  "reason": "A second contact at the brand responded; the original person has not replied.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-28T11:20:00+05:30",
+  "history_id": "BQ0179",
+  "brand_id": "A065",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-07T11:20:00+05:30",
+  "history_id": "BQ0056",
+  "brand_id": "A019",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Hearth Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-13T18:00:00+05:30",
+  "history_id": "BQ0217",
+  "brand_id": "A083",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-02T08:30:00+05:30",
+  "history_id": "BQ0257",
+  "brand_id": "A103",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-21T08:30:00+05:30",
+  "history_id": "BQ0095",
+  "brand_id": "A033",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-24T11:20:00+05:30",
+  "history_id": "BQ0370",
+  "brand_id": "A155",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-30T08:30:00+05:30",
+  "history_id": "BQ0290",
+  "brand_id": "A120",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Lumen Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-20T08:30:00+05:30",
+  "history_id": "BQ0297",
+  "brand_id": "A123",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-26T11:20:00+05:30",
+  "history_id": "BQ0047",
+  "brand_id": "A016",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Daybreak Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-06T12:00:00+05:30",
+  "history_id": "BQ0117",
+  "brand_id": "A041",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Mosaic Mobility",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0007",
+  "brand_id": "A003",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Daybreak Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-06T11:20:00+05:30",
+  "history_id": "BQ0106",
+  "brand_id": "A037",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Daybreak Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-27T11:20:00+05:30",
+  "history_id": "BQ0114",
+  "brand_id": "A040",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Bramble Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-16T11:20:00+05:30",
+  "history_id": "BQ0065",
+  "brand_id": "A022",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Nimble Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-29T08:30:00+05:30",
+  "history_id": "BQ0331",
+  "brand_id": "A139",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Aster Active",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-08T12:00:00+05:30",
+  "history_id": "BQ0030",
+  "brand_id": "A010",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Threads",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-13T18:00:00+05:30",
+  "history_id": "BQ0422",
+  "brand_id": "A175",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Pebble Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-17T08:30:00+05:30",
+  "history_id": "BQ0385",
+  "brand_id": "A161",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Glow Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0198",
+  "brand_id": "A075",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-12T08:30:00+05:30",
+  "history_id": "BQ0207",
+  "brand_id": "A079",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Kindred Active",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-09T12:00:00+05:30",
+  "history_id": "BQ0271",
+  "brand_id": "A110",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-04-04T18:00:00+05:30",
+  "history_id": "BQ0348",
+  "brand_id": "A146",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Beardo",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0003",
+  "brand_id": "A001",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Indigo Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-21T08:30:00+05:30",
+  "history_id": "BQ0240",
+  "brand_id": "A095",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-15T08:30:00+05:30",
+  "history_id": "BQ0326",
+  "brand_id": "A137",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Pebble Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-10T11:20:00+05:30",
+  "history_id": "BQ0375",
+  "brand_id": "A157",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Olive Collective",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-10T12:00:00+05:30",
+  "history_id": "BQ0365",
+  "brand_id": "A153",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Fable Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-24T12:00:00+05:30",
+  "history_id": "BQ0159",
+  "brand_id": "A057",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Nimble Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-03T08:30:00+05:30",
+  "history_id": "BQ0338",
+  "brand_id": "A142",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Daybreak Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-06T08:30:00+05:30",
+  "history_id": "BQ0128",
+  "brand_id": "A046",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-14T18:00:00+05:30",
+  "history_id": "BQ0186",
+  "brand_id": "A068",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-21T11:20:00+05:30",
+  "history_id": "BQ0122",
+  "brand_id": "A043",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Ripple Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-12T11:20:00+05:30",
+  "history_id": "BQ0406",
+  "brand_id": "A168",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-20T18:00:00+05:30",
+  "history_id": "BQ0424",
+  "brand_id": "A176",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Daybreak Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-18T08:30:00+05:30",
+  "history_id": "BQ0111",
+  "brand_id": "A039",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Aster Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-30T12:00:00+05:30",
+  "history_id": "BQ0021",
+  "brand_id": "A007",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Harbor Beverages",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0010",
+  "brand_id": "A004",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Bramble Wellness",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-25T12:00:00+05:30",
+  "history_id": "BQ0072",
+  "brand_id": "A024",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Meadow Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-13T11:20:00+05:30",
+  "history_id": "BQ0325",
+  "brand_id": "A136",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Indigo Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-14T08:30:00+05:30",
+  "history_id": "BQ0230",
+  "brand_id": "A090",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-28T08:30:00+05:30",
+  "history_id": "BQ0102",
+  "brand_id": "A036",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Ripple Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-09T08:30:00+05:30",
+  "history_id": "BQ0421",
+  "brand_id": "A175",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Indigo Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-08T18:00:00+05:30",
+  "history_id": "BQ0237",
+  "brand_id": "A093",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-25T12:00:00+05:30",
+  "history_id": "BQ0091",
+  "brand_id": "A031",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Indigo Pantry",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-25T18:00:00+05:30",
+  "history_id": "BQ0225",
+  "brand_id": "A087",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-07T08:30:00+05:30",
+  "history_id": "BQ0405",
+  "brand_id": "A168",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Juniper Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-26T08:30:00+05:30",
+  "history_id": "BQ0246",
+  "brand_id": "A098",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-11T18:00:00+05:30",
+  "history_id": "BQ0229",
+  "brand_id": "A089",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-27T12:00:00+05:30",
+  "history_id": "BQ0360",
+  "brand_id": "A151",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Ripple Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-28T08:30:00+05:30",
+  "history_id": "BQ0413",
+  "brand_id": "A171",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Olive Threads",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-24T12:00:00+05:30",
+  "history_id": "BQ0371",
+  "brand_id": "A155",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-27T08:30:00+05:30",
+  "history_id": "BQ0299",
+  "brand_id": "A124",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-20T08:30:00+05:30",
+  "history_id": "BQ0134",
+  "brand_id": "A048",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Meadow Living",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T12:00:00+05:30",
+  "history_id": "BQ0317",
+  "brand_id": "A132",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-26T12:00:00+05:30",
+  "history_id": "BQ0048",
+  "brand_id": "A016",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-19T08:30:00+05:30",
+  "history_id": "BQ0414",
+  "brand_id": "A172",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Hearth Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-19T08:30:00+05:30",
+  "history_id": "BQ0218",
+  "brand_id": "A084",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-07T08:30:00+05:30",
+  "history_id": "BQ0394",
+  "brand_id": "A164",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-06T18:00:00+05:30",
+  "history_id": "BQ0420",
+  "brand_id": "A174",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Aster Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-20T11:20:00+05:30",
+  "history_id": "BQ0041",
+  "brand_id": "A014",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Bramble Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-13T11:20:00+05:30",
+  "history_id": "BQ0062",
+  "brand_id": "A021",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Olive Wellness",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-17T12:00:00+05:30",
+  "history_id": "BQ0368",
+  "brand_id": "A154",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Ripple Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-05T11:20:00+05:30",
+  "history_id": "BQ0403",
+  "brand_id": "A167",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Nimble Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-04-03T11:20:00+05:30",
+  "history_id": "BQ0332",
+  "brand_id": "A139",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Aster Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-02T12:00:00+05:30",
+  "history_id": "BQ0024",
+  "brand_id": "A008",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Bramble Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-02T08:30:00+05:30",
+  "history_id": "BQ0070",
+  "brand_id": "A024",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Ripple Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-14T08:30:00+05:30",
+  "history_id": "BQ0407",
+  "brand_id": "A169",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Cedar Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-02T08:30:00+05:30",
+  "history_id": "BQ0082",
+  "brand_id": "A028",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Kindred Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-05T18:00:00+05:30",
+  "history_id": "BQ0280",
+  "brand_id": "A114",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-16T08:30:00+05:30",
+  "history_id": "BQ0253",
+  "brand_id": "A101",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-18T18:00:00+05:30",
+  "history_id": "BQ0196",
+  "brand_id": "A073",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-01T11:20:00+05:30",
+  "history_id": "BQ0346",
+  "brand_id": "A145",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Aster Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-03T08:30:00+05:30",
+  "history_id": "BQ0025",
+  "brand_id": "A009",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Juniper Living",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-27T18:00:00+05:30",
+  "history_id": "BQ0256",
+  "brand_id": "A102",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Willow Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-28T12:00:00+05:30",
+  "history_id": "BQ0427",
+  "brand_id": "A177",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Hearth Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T11:20:00+05:30",
+  "history_id": "BQ0210",
+  "brand_id": "A080",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-01T08:30:00+05:30",
+  "history_id": "BQ0322",
+  "brand_id": "A135",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Threads",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-19T12:00:00+05:30",
+  "history_id": "BQ0398",
+  "brand_id": "A165",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Lumen Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-06T08:30:00+05:30",
+  "history_id": "BQ0301",
+  "brand_id": "A125",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-04T08:30:00+05:30",
+  "history_id": "BQ0115",
+  "brand_id": "A041",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-03T08:30:00+05:30",
+  "history_id": "BQ0191",
+  "brand_id": "A071",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-08T12:00:00+05:30",
+  "history_id": "BQ0130",
+  "brand_id": "A046",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Aster Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-11T11:20:00+05:30",
+  "history_id": "BQ0032",
+  "brand_id": "A011",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-13T08:30:00+05:30",
+  "history_id": "BQ0303",
+  "brand_id": "A126",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-12T08:30:00+05:30",
+  "history_id": "BQ0377",
+  "brand_id": "A158",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Willow Active",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-04-17T18:00:00+05:30",
+  "history_id": "BQ0433",
+  "brand_id": "A180",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Pebble Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-17T12:00:00+05:30",
+  "history_id": "BQ0379",
+  "brand_id": "A158",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Fable Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-22T08:30:00+05:30",
+  "history_id": "BQ0173",
+  "brand_id": "A063",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Learning",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-01T12:00:00+05:30",
+  "history_id": "BQ0337",
+  "brand_id": "A141",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Glow Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-23T18:00:00+05:30",
+  "history_id": "BQ0201",
+  "brand_id": "A076",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-08T08:30:00+05:30",
+  "history_id": "BQ0315",
+  "brand_id": "A132",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-01T08:30:00+05:30",
+  "history_id": "BQ0154",
+  "brand_id": "A056",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-20T18:00:00+05:30",
+  "history_id": "BQ0219",
+  "brand_id": "A084",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-06T12:00:00+05:30",
+  "history_id": "BQ0107",
+  "brand_id": "A037",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Maple Devices",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-15T12:00:00+05:30",
+  "history_id": "BQ0018",
+  "brand_id": "A006",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Evergreen Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-15T11:20:00+05:30",
+  "history_id": "BQ0142",
+  "brand_id": "A051",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Daybreak Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-11T08:30:00+05:30",
+  "history_id": "BQ0108",
+  "brand_id": "A038",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Threads",
+  "qualification_status": "engaged",
+  "reason": "A second contact at the brand responded; the original person has not replied.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-03T11:20:00+05:30",
+  "history_id": "BQ0221",
+  "brand_id": "A085",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-10T12:00:00+05:30",
+  "history_id": "BQ0376",
+  "brand_id": "A157",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Aster Collective",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-17T12:00:00+05:30",
+  "history_id": "BQ0039",
+  "brand_id": "A013",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Cedar Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-09T08:30:00+05:30",
+  "history_id": "BQ0085",
+  "brand_id": "A029",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Willow Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-04-03T18:00:00+05:30",
+  "history_id": "BQ0429",
+  "brand_id": "A178",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Kindred Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-15T18:00:00+05:30",
+  "history_id": "BQ0273",
+  "brand_id": "A111",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-21T08:30:00+05:30",
+  "history_id": "BQ0100",
+  "brand_id": "A035",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-06T11:20:00+05:30",
+  "history_id": "BQ0116",
+  "brand_id": "A041",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-14T11:20:00+05:30",
+  "history_id": "BQ0260",
+  "brand_id": "A104",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cobalt Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-10T11:20:00+05:30",
+  "history_id": "BQ0014",
+  "brand_id": "A005",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Ripple Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-27T18:00:00+05:30",
+  "history_id": "BQ0418",
+  "brand_id": "A173",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Daybreak Collective",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-21T12:00:00+05:30",
+  "history_id": "BQ0123",
+  "brand_id": "A043",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Hearth Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-16T18:00:00+05:30",
+  "history_id": "BQ0208",
+  "brand_id": "A079",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Beardo",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-03T08:30:00+05:30",
+  "history_id": "BQ0001",
+  "brand_id": "A001",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Nimble Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-22T08:30:00+05:30",
+  "history_id": "BQ0328",
+  "brand_id": "A138",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Cedar Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-23T08:30:00+05:30",
+  "history_id": "BQ0089",
+  "brand_id": "A031",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Juniper Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-23T08:30:00+05:30",
+  "history_id": "BQ0263",
+  "brand_id": "A106",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Lumen Learning",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-11T12:00:00+05:30",
+  "history_id": "BQ0294",
+  "brand_id": "A121",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-19T08:30:00+05:30",
+  "history_id": "BQ0098",
+  "brand_id": "A034",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Aster Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-21T08:30:00+05:30",
+  "history_id": "BQ0046",
+  "brand_id": "A016",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Glow Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T08:30:00+05:30",
+  "history_id": "BQ0189",
+  "brand_id": "A070",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Wellness",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-20T12:00:00+05:30",
+  "history_id": "BQ0042",
+  "brand_id": "A014",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Aster Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-14T08:30:00+05:30",
+  "history_id": "BQ0043",
+  "brand_id": "A015",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Cedar Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0094",
+  "brand_id": "A032",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0355",
+  "brand_id": "A150",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Fable Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-27T08:30:00+05:30",
+  "history_id": "BQ0180",
+  "brand_id": "A066",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-10T08:30:00+05:30",
+  "history_id": "BQ0349",
+  "brand_id": "A147",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-03T11:20:00+05:30",
+  "history_id": "BQ0373",
+  "brand_id": "A156",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Willow Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-04-10T18:00:00+05:30",
+  "history_id": "BQ0431",
+  "brand_id": "A179",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Meadow Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-01T11:20:00+05:30",
+  "history_id": "BQ0307",
+  "brand_id": "A128",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-30T11:20:00+05:30",
+  "history_id": "BQ0020",
+  "brand_id": "A007",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Nimble Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-10T08:30:00+05:30",
+  "history_id": "BQ0340",
+  "brand_id": "A143",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Hearth Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-19T18:00:00+05:30",
+  "history_id": "BQ0223",
+  "brand_id": "A086",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-27T08:30:00+05:30",
+  "history_id": "BQ0049",
+  "brand_id": "A017",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-06T08:30:00+05:30",
+  "history_id": "BQ0292",
+  "brand_id": "A121",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-25T08:30:00+05:30",
+  "history_id": "BQ0147",
+  "brand_id": "A053",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Harbor Beverages",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-01-31T12:00:00+05:30",
+  "history_id": "BQ0012",
+  "brand_id": "A004",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Meadow Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-18T08:30:00+05:30",
+  "history_id": "BQ0309",
+  "brand_id": "A129",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-09T18:00:00+05:30",
+  "history_id": "BQ0206",
+  "brand_id": "A078",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-22T11:20:00+05:30",
+  "history_id": "BQ0353",
+  "brand_id": "A148",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-05T08:30:00+05:30",
+  "history_id": "BQ0363",
+  "brand_id": "A153",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Hearth Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-26T08:30:00+05:30",
+  "history_id": "BQ0212",
+  "brand_id": "A081",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-05T11:20:00+05:30",
+  "history_id": "BQ0026",
+  "brand_id": "A009",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Bramble Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-16T12:00:00+05:30",
+  "history_id": "BQ0066",
+  "brand_id": "A022",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Bramble Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-08T08:30:00+05:30",
+  "history_id": "BQ0058",
+  "brand_id": "A020",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Juniper Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-19T08:30:00+05:30",
+  "history_id": "BQ0244",
+  "brand_id": "A097",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-03T11:20:00+05:30",
+  "history_id": "BQ0176",
+  "brand_id": "A064",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-30T08:30:00+05:30",
+  "history_id": "BQ0126",
+  "brand_id": "A045",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Pebble Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-29T11:20:00+05:30",
+  "history_id": "BQ0389",
+  "brand_id": "A162",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Juniper Foods",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-27T11:20:00+05:30",
+  "history_id": "BQ0005",
+  "brand_id": "A002",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Hearth Pantry",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-03T12:00:00+05:30",
+  "history_id": "BQ0204",
+  "brand_id": "A077",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-26T11:20:00+05:30",
+  "history_id": "BQ0400",
+  "brand_id": "A166",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-11T12:00:00+05:30",
+  "history_id": "BQ0416",
+  "brand_id": "A172",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Aster Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-07T08:30:00+05:30",
+  "history_id": "BQ0040",
+  "brand_id": "A014",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Daybreak Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-16T08:30:00+05:30",
+  "history_id": "BQ0121",
+  "brand_id": "A043",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-17T08:30:00+05:30",
+  "history_id": "BQ0195",
+  "brand_id": "A073",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-15T08:30:00+05:30",
+  "history_id": "BQ0170",
+  "brand_id": "A062",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-25T08:30:00+05:30",
+  "history_id": "BQ0113",
+  "brand_id": "A040",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Fable Learning",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-13T12:00:00+05:30",
+  "history_id": "BQ0169",
+  "brand_id": "A061",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Threads",
+  "qualification_status": "engaged",
+  "reason": "A second contact at the brand responded; the original person has not replied.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-26T11:20:00+05:30",
+  "history_id": "BQ0199",
+  "brand_id": "A075",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Active",
+  "qualification_status": "engaged",
+  "reason": "A second contact at the brand responded; the original person has not replied.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-22T11:20:00+05:30",
+  "history_id": "BQ0231",
+  "brand_id": "A090",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0093",
+  "brand_id": "A032",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Wellness",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-03T12:00:00+05:30",
+  "history_id": "BQ0177",
+  "brand_id": "A064",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Threads",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-17T18:00:00+05:30",
+  "history_id": "BQ0262",
+  "brand_id": "A105",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Active",
+  "qualification_status": "engaged",
+  "reason": "A contact replied through a second acquisition channel; the original outreach had no response.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-25T11:20:00+05:30",
+  "history_id": "BQ0252",
+  "brand_id": "A100",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Threads",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0075",
+  "brand_id": "A025",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Kindred Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-18T08:30:00+05:30",
+  "history_id": "BQ0283",
+  "brand_id": "A116",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Kindred Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-19T18:00:00+05:30",
+  "history_id": "BQ0284",
+  "brand_id": "A116",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0074",
+  "brand_id": "A025",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Pebble Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-26T12:00:00+05:30",
+  "history_id": "BQ0401",
+  "brand_id": "A166",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-02T08:30:00+05:30",
+  "history_id": "BQ0419",
+  "brand_id": "A174",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Pebble Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-31T08:30:00+05:30",
+  "history_id": "BQ0391",
+  "brand_id": "A163",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Cedar Collective",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-11T12:00:00+05:30",
+  "history_id": "BQ0097",
+  "brand_id": "A033",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-26T08:30:00+05:30",
+  "history_id": "BQ0372",
+  "brand_id": "A156",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Glow Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-22T08:30:00+05:30",
+  "history_id": "BQ0200",
+  "brand_id": "A076",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-20T08:30:00+05:30",
+  "history_id": "BQ0305",
+  "brand_id": "A127",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-05T11:20:00+05:30",
+  "history_id": "BQ0392",
+  "brand_id": "A163",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Hearth Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-05T08:30:00+05:30",
+  "history_id": "BQ0214",
+  "brand_id": "A082",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Kindred Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-09T11:20:00+05:30",
+  "history_id": "BQ0270",
+  "brand_id": "A110",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-06T08:30:00+05:30",
+  "history_id": "BQ0028",
+  "brand_id": "A010",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Indigo Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-24T08:30:00+05:30",
+  "history_id": "BQ0224",
+  "brand_id": "A087",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-11T08:30:00+05:30",
+  "history_id": "BQ0061",
+  "brand_id": "A021",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Evergreen Collective",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-27T12:00:00+05:30",
+  "history_id": "BQ0149",
+  "brand_id": "A053",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-20T11:20:00+05:30",
+  "history_id": "BQ0171",
+  "brand_id": "A062",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0054",
+  "brand_id": "A018",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Evergreen Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-10T11:20:00+05:30",
+  "history_id": "BQ0153",
+  "brand_id": "A055",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Indigo Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-28T08:30:00+05:30",
+  "history_id": "BQ0241",
+  "brand_id": "A096",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-09T08:30:00+05:30",
+  "history_id": "BQ0251",
+  "brand_id": "A100",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-31T08:30:00+05:30",
+  "history_id": "BQ0226",
+  "brand_id": "A088",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-25T08:30:00+05:30",
+  "history_id": "BQ0311",
+  "brand_id": "A130",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-24T11:20:00+05:30",
+  "history_id": "BQ0381",
+  "brand_id": "A159",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Hearth Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-12T08:30:00+05:30",
+  "history_id": "BQ0216",
+  "brand_id": "A083",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Pantry",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-20T18:00:00+05:30",
+  "history_id": "BQ0245",
+  "brand_id": "A097",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact replied through a second acquisition channel; the original outreach had no response.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-04-07T11:20:00+05:30",
+  "history_id": "BQ0174",
+  "brand_id": "A063",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Kindred Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-22T18:00:00+05:30",
+  "history_id": "BQ0266",
+  "brand_id": "A108",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Devices",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-05T12:00:00+05:30",
+  "history_id": "BQ0027",
+  "brand_id": "A009",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Evergreen Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T08:30:00+05:30",
+  "history_id": "BQ0131",
+  "brand_id": "A047",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-29T08:30:00+05:30",
+  "history_id": "BQ0361",
+  "brand_id": "A152",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Hearth Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-29T08:30:00+05:30",
+  "history_id": "BQ0202",
+  "brand_id": "A077",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-08T08:30:00+05:30",
+  "history_id": "BQ0167",
+  "brand_id": "A061",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-14T12:00:00+05:30",
+  "history_id": "BQ0036",
+  "brand_id": "A012",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Cedar Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-25T11:20:00+05:30",
+  "history_id": "BQ0090",
+  "brand_id": "A031",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Juniper Devices",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-07T12:00:00+05:30",
+  "history_id": "BQ0250",
+  "brand_id": "A099",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-07T08:30:00+05:30",
+  "history_id": "BQ0228",
+  "brand_id": "A089",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-19T18:00:00+05:30",
+  "history_id": "BQ0099",
+  "brand_id": "A034",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-21T18:00:00+05:30",
+  "history_id": "BQ0188",
+  "brand_id": "A069",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-02T11:20:00+05:30",
+  "history_id": "BQ0023",
+  "brand_id": "A008",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Fable Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-22T08:30:00+05:30",
+  "history_id": "BQ0162",
+  "brand_id": "A059",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Mosaic Mobility",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-15T12:00:00+05:30",
+  "history_id": "BQ0009",
+  "brand_id": "A003",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Nimble Pantry",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-04-16T18:00:00+05:30",
+  "history_id": "BQ0327",
+  "brand_id": "A137",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Indigo Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-28T08:30:00+05:30",
+  "history_id": "BQ0234",
+  "brand_id": "A092",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-08T11:20:00+05:30",
+  "history_id": "BQ0129",
+  "brand_id": "A046",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Bramble Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-16T08:30:00+05:30",
+  "history_id": "BQ0076",
+  "brand_id": "A026",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-05T08:30:00+05:30",
+  "history_id": "BQ0374",
+  "brand_id": "A157",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Kindred Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-23T11:20:00+05:30",
+  "history_id": "BQ0275",
+  "brand_id": "A112",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-21T18:00:00+05:30",
+  "history_id": "BQ0112",
+  "brand_id": "A039",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Evergreen Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-27T11:20:00+05:30",
+  "history_id": "BQ0148",
+  "brand_id": "A053",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-17T08:30:00+05:30",
+  "history_id": "BQ0031",
+  "brand_id": "A011",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Fable Living",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-20T12:00:00+05:30",
+  "history_id": "BQ0172",
+  "brand_id": "A062",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Harbor Beverages",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-01-31T11:20:00+05:30",
+  "history_id": "BQ0011",
+  "brand_id": "A004",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Lumen Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-19T18:00:00+05:30",
+  "history_id": "BQ0287",
+  "brand_id": "A118",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-15T08:30:00+05:30",
+  "history_id": "BQ0160",
+  "brand_id": "A058",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-31T11:20:00+05:30",
+  "history_id": "BQ0384",
+  "brand_id": "A160",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Evergreen Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-22T12:00:00+05:30",
+  "history_id": "BQ0136",
+  "brand_id": "A048",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0053",
+  "brand_id": "A018",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Olive Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-23T11:20:00+05:30",
+  "history_id": "BQ0356",
+  "brand_id": "A150",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Nimble Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-27T11:20:00+05:30",
+  "history_id": "BQ0329",
+  "brand_id": "A138",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-19T08:30:00+05:30",
+  "history_id": "BQ0369",
+  "brand_id": "A155",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Aster Threads",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-23T12:00:00+05:30",
+  "history_id": "BQ0045",
+  "brand_id": "A015",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Nimble Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-03T08:30:00+05:30",
+  "history_id": "BQ0347",
+  "brand_id": "A146",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Meadow Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-22T08:30:00+05:30",
+  "history_id": "BQ0320",
+  "brand_id": "A134",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-20T18:00:00+05:30",
+  "history_id": "BQ0254",
+  "brand_id": "A101",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-09T08:30:00+05:30",
+  "history_id": "BQ0259",
+  "brand_id": "A104",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Foods",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0004",
+  "brand_id": "A002",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Bramble Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-05T08:30:00+05:30",
+  "history_id": "BQ0055",
+  "brand_id": "A019",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Pebble Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-23T12:00:00+05:30",
+  "history_id": "BQ0387",
+  "brand_id": "A161",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Glow Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-03T08:30:00+05:30",
+  "history_id": "BQ0183",
+  "brand_id": "A067",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Wellness",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-22T12:00:00+05:30",
+  "history_id": "BQ0344",
+  "brand_id": "A144",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Maple Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-15T11:20:00+05:30",
+  "history_id": "BQ0017",
+  "brand_id": "A006",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Juniper Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-07T11:20:00+05:30",
+  "history_id": "BQ0249",
+  "brand_id": "A099",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-18T11:20:00+05:30",
+  "history_id": "BQ0088",
+  "brand_id": "A030",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Collective",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-18T12:00:00+05:30",
+  "history_id": "BQ0069",
+  "brand_id": "A023",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Cedar Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-23T08:30:00+05:30",
+  "history_id": "BQ0079",
+  "brand_id": "A027",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-01T11:20:00+05:30",
+  "history_id": "BQ0050",
+  "brand_id": "A017",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Kindred Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-25T08:30:00+05:30",
+  "history_id": "BQ0277",
+  "brand_id": "A113",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-21T11:20:00+05:30",
+  "history_id": "BQ0145",
+  "brand_id": "A052",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Nimble Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-14T18:00:00+05:30",
+  "history_id": "BQ0341",
+  "brand_id": "A143",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Olive Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-03T11:20:00+05:30",
+  "history_id": "BQ0362",
+  "brand_id": "A152",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Hearth Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-17T08:30:00+05:30",
+  "history_id": "BQ0222",
+  "brand_id": "A086",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-19T08:30:00+05:30",
+  "history_id": "BQ0209",
+  "brand_id": "A080",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-23T18:00:00+05:30",
+  "history_id": "BQ0125",
+  "brand_id": "A044",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-14T11:20:00+05:30",
+  "history_id": "BQ0035",
+  "brand_id": "A012",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Olive Pantry",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-15T12:00:00+05:30",
+  "history_id": "BQ0351",
+  "brand_id": "A147",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Nimble Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-24T08:30:00+05:30",
+  "history_id": "BQ0345",
+  "brand_id": "A145",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Meadow Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-26T18:00:00+05:30",
+  "history_id": "BQ0321",
+  "brand_id": "A134",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Active",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-26T18:00:00+05:30",
+  "history_id": "BQ0312",
+  "brand_id": "A130",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-15T11:20:00+05:30",
+  "history_id": "BQ0132",
+  "brand_id": "A047",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-21T08:30:00+05:30",
+  "history_id": "BQ0410",
+  "brand_id": "A170",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Lumen Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T08:30:00+05:30",
+  "history_id": "BQ0295",
+  "brand_id": "A122",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-19T11:20:00+05:30",
+  "history_id": "BQ0397",
+  "brand_id": "A165",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Olive Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-24T08:30:00+05:30",
+  "history_id": "BQ0354",
+  "brand_id": "A149",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-02T08:30:00+05:30",
+  "history_id": "BQ0052",
+  "brand_id": "A018",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Evergreen Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-15T12:00:00+05:30",
+  "history_id": "BQ0133",
+  "brand_id": "A047",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-13T11:20:00+05:30",
+  "history_id": "BQ0316",
+  "brand_id": "A132",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Devices",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-24T12:00:00+05:30",
+  "history_id": "BQ0382",
+  "brand_id": "A159",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Lumen Works",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-14T18:00:00+05:30",
+  "history_id": "BQ0304",
+  "brand_id": "A126",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-16T08:30:00+05:30",
+  "history_id": "BQ0087",
+  "brand_id": "A030",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Indigo Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-02T11:20:00+05:30",
+  "history_id": "BQ0242",
+  "brand_id": "A096",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Threads",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-02T18:00:00+05:30",
+  "history_id": "BQ0323",
+  "brand_id": "A135",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Devices",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-19T11:20:00+05:30",
+  "history_id": "BQ0408",
+  "brand_id": "A169",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Hearth Living",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-06T18:00:00+05:30",
+  "history_id": "BQ0215",
+  "brand_id": "A082",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Works",
+  "qualification_status": "unqualified",
+  "reason": "No viable sponsorship discussion is open after the response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-01T12:00:00+05:30",
+  "history_id": "BQ0182",
+  "brand_id": "A066",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Works",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-02T12:00:00+05:30",
+  "history_id": "BQ0243",
+  "brand_id": "A096",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-06T11:20:00+05:30",
+  "history_id": "BQ0165",
+  "brand_id": "A060",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Kindred Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-11T08:30:00+05:30",
+  "history_id": "BQ0281",
+  "brand_id": "A115",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0080",
+  "brand_id": "A027",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Ripple Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-26T11:20:00+05:30",
+  "history_id": "BQ0411",
+  "brand_id": "A170",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Juniper Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-02T08:30:00+05:30",
+  "history_id": "BQ0248",
+  "brand_id": "A099",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-10T11:20:00+05:30",
+  "history_id": "BQ0364",
+  "brand_id": "A153",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Aster Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-31T08:30:00+05:30",
+  "history_id": "BQ0037",
+  "brand_id": "A013",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Ripple Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-26T08:30:00+05:30",
+  "history_id": "BQ0417",
+  "brand_id": "A173",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Lumen Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-23T08:30:00+05:30",
+  "history_id": "BQ0288",
+  "brand_id": "A119",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-29T08:30:00+05:30",
+  "history_id": "BQ0175",
+  "brand_id": "A064",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-30T18:00:00+05:30",
+  "history_id": "BQ0213",
+  "brand_id": "A081",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-19T08:30:00+05:30",
+  "history_id": "BQ0380",
+  "brand_id": "A159",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Cedar Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-30T12:00:00+05:30",
+  "history_id": "BQ0104",
+  "brand_id": "A036",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Active",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-10T12:00:00+05:30",
+  "history_id": "BQ0060",
+  "brand_id": "A020",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Maple Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0016",
+  "brand_id": "A006",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Nimble Active",
+  "qualification_status": "engaged",
+  "reason": "A contact replied through a second acquisition channel; the original outreach had no response.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-05T11:20:00+05:30",
+  "history_id": "BQ0334",
+  "brand_id": "A140",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Active",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-26T12:00:00+05:30",
+  "history_id": "BQ0412",
+  "brand_id": "A170",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Fable Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-20T08:30:00+05:30",
+  "history_id": "BQ0178",
+  "brand_id": "A065",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-10T08:30:00+05:30",
+  "history_id": "BQ0193",
+  "brand_id": "A072",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-11T12:00:00+05:30",
+  "history_id": "BQ0033",
+  "brand_id": "A011",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Bramble Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-19T08:30:00+05:30",
+  "history_id": "BQ0064",
+  "brand_id": "A022",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Kindred Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-11T08:30:00+05:30",
+  "history_id": "BQ0272",
+  "brand_id": "A111",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-01T08:30:00+05:30",
+  "history_id": "BQ0313",
+  "brand_id": "A131",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-16T08:30:00+05:30",
+  "history_id": "BQ0261",
+  "brand_id": "A105",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Active",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T12:00:00+05:30",
+  "history_id": "BQ0211",
+  "brand_id": "A080",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Glow Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-10T08:30:00+05:30",
+  "history_id": "BQ0185",
+  "brand_id": "A068",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-27T08:30:00+05:30",
+  "history_id": "BQ0137",
+  "brand_id": "A049",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Evergreen Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-01-19T08:30:00+05:30",
+  "history_id": "BQ0144",
+  "brand_id": "A052",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Olive Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-22T08:30:00+05:30",
+  "history_id": "BQ0358",
+  "brand_id": "A151",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Fable Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-01T11:20:00+05:30",
+  "history_id": "BQ0181",
+  "brand_id": "A066",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-22T11:20:00+05:30",
+  "history_id": "BQ0343",
+  "brand_id": "A144",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Pebble Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-12T11:20:00+05:30",
+  "history_id": "BQ0395",
+  "brand_id": "A164",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Kindred Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-04T08:30:00+05:30",
+  "history_id": "BQ0279",
+  "brand_id": "A114",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-27T12:00:00+05:30",
+  "history_id": "BQ0330",
+  "brand_id": "A138",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Indigo Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-05T11:20:00+05:30",
+  "history_id": "BQ0227",
+  "brand_id": "A088",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Willow Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-09T08:30:00+05:30",
+  "history_id": "BQ0430",
+  "brand_id": "A179",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Willow Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-02T08:30:00+05:30",
+  "history_id": "BQ0428",
+  "brand_id": "A178",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Indigo Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-07T08:30:00+05:30",
+  "history_id": "BQ0236",
+  "brand_id": "A093",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Beardo",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-04T12:00:00+05:30",
+  "history_id": "BQ0003",
+  "brand_id": "A001",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Indigo Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-15T18:00:00+05:30",
+  "history_id": "BQ0239",
+  "brand_id": "A094",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-01-27T11:20:00+05:30",
+  "history_id": "BQ0359",
+  "brand_id": "A151",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Juniper Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-03T18:00:00+05:30",
+  "history_id": "BQ0258",
+  "brand_id": "A103",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Collective",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-05T12:00:00+05:30",
+  "history_id": "BQ0393",
+  "brand_id": "A163",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Kindred Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-29T18:00:00+05:30",
+  "history_id": "BQ0278",
+  "brand_id": "A113",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-19T18:00:00+05:30",
+  "history_id": "BQ0310",
+  "brand_id": "A129",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Collective",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-11T11:20:00+05:30",
+  "history_id": "BQ0096",
+  "brand_id": "A033",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Fable Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-19T18:00:00+05:30",
+  "history_id": "BQ0161",
+  "brand_id": "A058",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Devices",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-19T12:00:00+05:30",
+  "history_id": "BQ0409",
+  "brand_id": "A169",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Nimble Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-20T08:30:00+05:30",
+  "history_id": "BQ0333",
+  "brand_id": "A140",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Cedar Studio",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-04T12:00:00+05:30",
+  "history_id": "BQ0084",
+  "brand_id": "A028",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Ripple Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-05T12:00:00+05:30",
+  "history_id": "BQ0404",
+  "brand_id": "A167",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Olive Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-15T11:20:00+05:30",
+  "history_id": "BQ0350",
+  "brand_id": "A147",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Indigo Learning",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-25T18:00:00+05:30",
+  "history_id": "BQ0233",
+  "brand_id": "A091",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Living",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-01T18:00:00+05:30",
+  "history_id": "BQ0235",
+  "brand_id": "A092",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-24T08:30:00+05:30",
+  "history_id": "BQ0388",
+  "brand_id": "A162",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Lumen Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-25T08:30:00+05:30",
+  "history_id": "BQ0285",
+  "brand_id": "A117",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Indigo Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-14T08:30:00+05:30",
+  "history_id": "BQ0238",
+  "brand_id": "A094",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-13T11:20:00+05:30",
+  "history_id": "BQ0168",
+  "brand_id": "A061",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-17T08:30:00+05:30",
+  "history_id": "BQ0342",
+  "brand_id": "A144",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Cobalt Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-10T12:00:00+05:30",
+  "history_id": "BQ0015",
+  "brand_id": "A005",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Nimble Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-01T11:20:00+05:30",
+  "history_id": "BQ0336",
+  "brand_id": "A141",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Devices",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-03-07T12:00:00+05:30",
+  "history_id": "BQ0057",
+  "brand_id": "A019",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Meadow Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-27T08:30:00+05:30",
+  "history_id": "BQ0306",
+  "brand_id": "A128",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-30T11:20:00+05:30",
+  "history_id": "BQ0103",
+  "brand_id": "A036",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Hearth Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-26T08:30:00+05:30",
+  "history_id": "BQ0220",
+  "brand_id": "A085",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Willow Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-23T08:30:00+05:30",
+  "history_id": "BQ0425",
+  "brand_id": "A177",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Cobalt Learning",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-01-15T08:30:00+05:30",
+  "history_id": "BQ0013",
+  "brand_id": "A005",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Fable Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-26T18:00:00+05:30",
+  "history_id": "BQ0163",
+  "brand_id": "A059",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Willow Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-16T08:30:00+05:30",
+  "history_id": "BQ0432",
+  "brand_id": "A180",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Pantry",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-07T18:00:00+05:30",
+  "history_id": "BQ0184",
+  "brand_id": "A067",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-06T08:30:00+05:30",
+  "history_id": "BQ0139",
+  "brand_id": "A050",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-23T11:20:00+05:30",
+  "history_id": "BQ0386",
+  "brand_id": "A161",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Lumen Threads",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-07T18:00:00+05:30",
+  "history_id": "BQ0302",
+  "brand_id": "A125",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Hearth Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-05T08:30:00+05:30",
+  "history_id": "BQ0205",
+  "brand_id": "A078",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-01T08:30:00+05:30",
+  "history_id": "BQ0164",
+  "brand_id": "A060",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Wellness",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-02-25T11:20:00+05:30",
+  "history_id": "BQ0071",
+  "brand_id": "A024",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Glow Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-17T08:30:00+05:30",
+  "history_id": "BQ0187",
+  "brand_id": "A069",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-08T08:30:00+05:30",
+  "history_id": "BQ0157",
+  "brand_id": "A057",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Evergreen Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-17T11:20:00+05:30",
+  "history_id": "BQ0155",
+  "brand_id": "A056",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-29T12:00:00+05:30",
+  "history_id": "BQ0390",
+  "brand_id": "A162",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Daybreak Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-13T11:20:00+05:30",
+  "history_id": "BQ0119",
+  "brand_id": "A042",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Bramble Threads",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-09T08:30:00+05:30",
+  "history_id": "BQ0073",
+  "brand_id": "A025",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Meadow Studio",
+  "qualification_status": "unqualified",
+  "reason": "Contact interest exists, but the brand does not match the partnership brief.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-04-01T12:00:00+05:30",
+  "history_id": "BQ0308",
+  "brand_id": "A128",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Lumen Learning",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-11T11:20:00+05:30",
+  "history_id": "BQ0293",
+  "brand_id": "A121",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-02-12T08:30:00+05:30",
+  "history_id": "BQ0366",
+  "brand_id": "A154",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Daybreak Living",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-13T12:00:00+05:30",
+  "history_id": "BQ0120",
+  "brand_id": "A042",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Cedar Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-23T11:20:00+05:30",
+  "history_id": "BQ0101",
+  "brand_id": "A035",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Aster Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-08T11:20:00+05:30",
+  "history_id": "BQ0029",
+  "brand_id": "A010",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Evergreen Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-04T18:00:00+05:30",
+  "history_id": "BQ0151",
+  "brand_id": "A054",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Willow Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-28T11:20:00+05:30",
+  "history_id": "BQ0426",
+  "brand_id": "A177",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Pebble Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-26T08:30:00+05:30",
+  "history_id": "BQ0383",
+  "brand_id": "A160",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Juniper Foods",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-01-27T12:00:00+05:30",
+  "history_id": "BQ0006",
+  "brand_id": "A002",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Lumen Wellness",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-31T18:00:00+05:30",
+  "history_id": "BQ0300",
+  "brand_id": "A124",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Ripple Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-11T11:20:00+05:30",
+  "history_id": "BQ0415",
+  "brand_id": "A172",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Active",
+  "qualification_status": "engaged",
+  "reason": "A second contact at the brand responded; the original person has not replied.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0190",
+  "brand_id": "A070",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-03-30T18:00:00+05:30",
+  "history_id": "BQ0138",
+  "brand_id": "A049",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Hearth Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-03T11:20:00+05:30",
+  "history_id": "BQ0203",
+  "brand_id": "A077",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Works",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T11:20:00+05:30",
+  "history_id": "BQ0077",
+  "brand_id": "A026",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Pantry",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Partner Interest Form",
+  "effective_at": "2025-03-01T12:00:00+05:30",
+  "history_id": "BQ0051",
+  "brand_id": "A017",
+  "sponsor_campaign_id": "SC04"
+ },
+ {
+  "brand_name": "Cedar Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-12T18:00:00+05:30",
+  "history_id": "BQ0086",
+  "brand_id": "A029",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Evergreen Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-22T11:20:00+05:30",
+  "history_id": "BQ0135",
+  "brand_id": "A048",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Kindred Living",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-18T08:30:00+05:30",
+  "history_id": "BQ0274",
+  "brand_id": "A112",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Bramble Learning",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-13T12:00:00+05:30",
+  "history_id": "BQ0063",
+  "brand_id": "A021",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Kindred Devices",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-01-28T08:30:00+05:30",
+  "history_id": "BQ0267",
+  "brand_id": "A109",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Kindred Pantry",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-30T08:30:00+05:30",
+  "history_id": "BQ0264",
+  "brand_id": "A107",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Meadow Collective",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-15T08:30:00+05:30",
+  "history_id": "BQ0318",
+  "brand_id": "A133",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Lumen Active",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-04T11:20:00+05:30",
+  "history_id": "BQ0291",
+  "brand_id": "A120",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Cedar Studio",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Past Conversation Revival",
+  "effective_at": "2025-02-04T11:20:00+05:30",
+  "history_id": "BQ0083",
+  "brand_id": "A028",
+  "sponsor_campaign_id": "SC06"
+ },
+ {
+  "brand_name": "Glow Wellness",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-24T08:30:00+05:30",
+  "history_id": "BQ0197",
+  "brand_id": "A074",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Nimble Living",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-08T11:20:00+05:30",
+  "history_id": "BQ0339",
+  "brand_id": "A142",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Lumen Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-24T18:00:00+05:30",
+  "history_id": "BQ0298",
+  "brand_id": "A123",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Juniper Studio",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-27T18:00:00+05:30",
+  "history_id": "BQ0247",
+  "brand_id": "A098",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Olive Studio",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-03-17T08:30:00+05:30",
+  "history_id": "BQ0352",
+  "brand_id": "A148",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Evergreen Works",
+  "qualification_status": "qualified",
+  "reason": "Audience and partnership fit confirmed through the conversation.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-17T12:00:00+05:30",
+  "history_id": "BQ0156",
+  "brand_id": "A056",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Pebble Works",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Creator Network Referrals",
+  "effective_at": "2025-02-21T08:30:00+05:30",
+  "history_id": "BQ0399",
+  "brand_id": "A166",
+  "sponsor_campaign_id": "SC05"
+ },
+ {
+  "brand_name": "Meadow Collective",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-03-19T18:00:00+05:30",
+  "history_id": "BQ0319",
+  "brand_id": "A133",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Lumen Devices",
+  "qualification_status": "dormant",
+  "reason": "No contact response recorded after repeated outreach.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-24T18:00:00+05:30",
+  "history_id": "BQ0289",
+  "brand_id": "A119",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Fable Pantry",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-24T11:20:00+05:30",
+  "history_id": "BQ0158",
+  "brand_id": "A057",
+  "sponsor_campaign_id": "SC03"
+ },
+ {
+  "brand_name": "Beardo",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Warm Partner Introductions",
+  "effective_at": "2025-03-04T11:20:00+05:30",
+  "history_id": "BQ0002",
+  "brand_id": "A001",
+  "sponsor_campaign_id": "SC02"
+ },
+ {
+  "brand_name": "Kindred Active",
+  "qualification_status": "unreviewed",
+  "reason": "Brand added to sponsorship research; fit has not been assessed.",
+  "source_campaign_name": "Brand Discovery Email",
+  "effective_at": "2025-02-04T08:30:00+05:30",
+  "history_id": "BQ0269",
+  "brand_id": "A110",
+  "sponsor_campaign_id": "SC01"
+ },
+ {
+  "brand_name": "Daybreak Threads",
+  "qualification_status": "engaged",
+  "reason": "A contact responded; response alone does not establish brand fit.",
+  "source_campaign_name": "Brand Leader LinkedIn",
+  "effective_at": "2025-02-01T11:20:00+05:30",
+  "history_id": "BQ0127",
+  "brand_id": "A045",
+  "sponsor_campaign_id": "SC03"
+ }
+]
